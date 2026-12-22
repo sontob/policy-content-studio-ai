@@ -1,0 +1,42 @@
+{
+  "total_queries": 25,
+  "embed_provider": "bedrock:amazon.titan-embed-text-v2:0:512",
+  "stages": [
+    {
+      "stage_id": "1_vector_only",
+      "stage_label": "① Vector Only (Titan v2)",
+      "total_queries": 25,
+      "avg_recall_at_k": 0.51,
+      "avg_filter_precision": 0.25,
+      "overlap_detection_rate": 0.0,
+      "avg_latency_ms": 8.27
+    },
+    {
+      "stage_id": "2_bm25_hybrid_rrf",
+      "stage_label": "② + BM25 Hybrid (RRF)",
+      "total_queries": 25,
+      "avg_recall_at_k": 0.5133,
+      "avg_filter_precision": 0.25,
+      "overlap_detection_rate": 0.0,
+      "avg_latency_ms": 8.17
+    },
+    {
+      "stage_id": "3_kg_sql_filter",
+      "stage_label": "③ + KG/SQL 사전 필터",
+      "total_queries": 25,
+      "avg_recall_at_k": 0.92,
+      "avg_filter_precision": 1.0,
+      "overlap_detection_rate": 1.0,
+      "avg_latency_ms": 7.01
+    },
+    {
+      "stage_id": "4_reranker_full_ours",
+      "stage_label": "④ + 2단계 Reranker (Full Ours)",
+      "total_queries": 25,
+      "avg_recall_at_k": 0.94,
+      "avg_filter_precision": 1.0,
+      "overlap_detection_rate": 1.0,
+      "avg_latency_ms": 7.72
+    }
+  ]
+}

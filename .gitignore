@@ -1,0 +1,9 @@
+.venv/
+.venv-wsl/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/*.db
+aws/.build/
+_backup_v3_snapshot/

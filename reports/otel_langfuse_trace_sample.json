@@ -1,0 +1,674 @@
+{
+  "otel_otlp": {
+    "resourceSpans": [
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "policy-studio-v3"
+              }
+            },
+            {
+              "key": "service.version",
+              "value": {
+                "stringValue": "3.0.0"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "policy_studio.curation_agent",
+              "version": "3.0.0"
+            },
+            "spans": [
+              {
+                "traceId": "45270bf1eaf070c646acc7dec1532c98",
+                "spanId": "b163d8cc9adf4f33",
+                "name": "curation_agent.single_related",
+                "kind": 1,
+                "startTimeUnixNano": "1797424412517265920",
+                "endTimeUnixNano": "1797424412522265920",
+                "attributes": [
+                  {
+                    "key": "policy.mode",
+                    "value": {
+                      "stringValue": "single_related"
+                    }
+                  },
+                  {
+                    "key": "policy.query_scope",
+                    "value": {
+                      "stringValue": "local"
+                    }
+                  },
+                  {
+                    "key": "policy.passed",
+                    "value": {
+                      "boolValue": true
+                    }
+                  },
+                  {
+                    "key": "policy.attempts",
+                    "value": {
+                      "intValue": "2"
+                    }
+                  },
+                  {
+                    "key": "policy.memory_rules_recalled",
+                    "value": {
+                      "intValue": "2"
+                    }
+                  },
+                  {
+                    "key": "policy.violation_count",
+                    "value": {
+                      "intValue": "0"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1,
+                  "message": "OK"
+                }
+              },
+              {
+                "traceId": "45270bf1eaf070c646acc7dec1532c98",
+                "spanId": "46e75796d907b33f",
+                "parentSpanId": "b163d8cc9adf4f33",
+                "name": "node.route_and_parse",
+                "kind": 1,
+                "startTimeUnixNano": "1797424412518265920",
+                "endTimeUnixNano": "1797424412519265920",
+                "attributes": [
+                  {
+                    "key": "step.mode",
+                    "value": {
+                      "stringValue": "single_related"
+                    }
+                  },
+                  {
+                    "key": "step.query_scope",
+                    "value": {
+                      "stringValue": "local"
+                    }
+                  },
+                  {
+                    "key": "step.target_policy_id",
+                    "value": {
+                      "stringValue": "PBLN_000000000128258"
+                    }
+                  },
+                  {
+                    "key": "step.filters",
+                    "value": {
+                      "stringValue": "{}"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "45270bf1eaf070c646acc7dec1532c98",
+                "spanId": "4280632bc1e426bf",
+                "parentSpanId": "b163d8cc9adf4f33",
+                "name": "node.gather_kg_sql_tools",
+                "kind": 1,
+                "startTimeUnixNano": "1797424412519265920",
+                "endTimeUnixNano": "1797424412520265920",
+                "attributes": [
+                  {
+                    "key": "step.candidate_count",
+                    "value": {
+                      "intValue": "4"
+                    }
+                  },
+                  {
+                    "key": "step.candidate_ids",
+                    "value": {
+                      "stringValue": "[\"PBLN_000000000128258\", \"PBLN_000000000128237\", \"PBLN_000000000128236\", \"PBLN_000000000128244\"]"
+                    }
+                  },
+                  {
+                    "key": "step.overlap_warning_count",
+                    "value": {
+                      "intValue": "0"
+                    }
+                  },
+                  {
+                    "key": "step.recalled_memory_count",
+                    "value": {
+                      "intValue": "2"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "45270bf1eaf070c646acc7dec1532c98",
+                "spanId": "31295dd01be4d5cd",
+                "parentSpanId": "b163d8cc9adf4f33",
+                "name": "node.gather_rag_evidence",
+                "kind": 1,
+                "startTimeUnixNano": "1797424412520265920",
+                "endTimeUnixNano": "1797424412521265920",
+                "attributes": [
+                  {
+                    "key": "step.evidence_chunks",
+                    "value": {
+                      "intValue": "8"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "45270bf1eaf070c646acc7dec1532c98",
+                "spanId": "f48b0c030965006a",
+                "parentSpanId": "b163d8cc9adf4f33",
+                "name": "node.synthesize_package",
+                "kind": 1,
+                "startTimeUnixNano": "1797424412521265920",
+                "endTimeUnixNano": "1797424412522265920",
+                "attributes": [
+                  {
+                    "key": "step.attempt",
+                    "value": {
+                      "intValue": "1"
+                    }
+                  },
+                  {
+                    "key": "step.selected_policy_ids",
+                    "value": {
+                      "stringValue": "[\"PBLN_000000000128258\", \"PBLN_000000000128237\", \"PBLN_000000000128236\", \"PBLN_000000000128244\"]"
+                    }
+                  },
+                  {
+                    "key": "step.slide_count",
+                    "value": {
+                      "intValue": "4"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "45270bf1eaf070c646acc7dec1532c98",
+                "spanId": "5790bea95554b74d",
+                "parentSpanId": "b163d8cc9adf4f33",
+                "name": "node.verify_guardrails",
+                "kind": 1,
+                "startTimeUnixNano": "1797424412522265920",
+                "endTimeUnixNano": "1797424412523265920",
+                "attributes": [
+                  {
+                    "key": "step.attempt",
+                    "value": {
+                      "intValue": "1"
+                    }
+                  },
+                  {
+                    "key": "step.passed",
+                    "value": {
+                      "boolValue": false
+                    }
+                  },
+                  {
+                    "key": "step.violation_count",
+                    "value": {
+                      "intValue": "5"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "45270bf1eaf070c646acc7dec1532c98",
+                "spanId": "6d2fa7780a89d1f4",
+                "parentSpanId": "b163d8cc9adf4f33",
+                "name": "node.synthesize_package",
+                "kind": 1,
+                "startTimeUnixNano": "1797424412523265920",
+                "endTimeUnixNano": "1797424412524265920",
+                "attributes": [
+                  {
+                    "key": "step.attempt",
+                    "value": {
+                      "intValue": "2"
+                    }
+                  },
+                  {
+                    "key": "step.selected_policy_ids",
+                    "value": {
+                      "stringValue": "[\"PBLN_000000000128258\", \"PBLN_000000000128237\", \"PBLN_000000000128236\", \"PBLN_000000000128244\"]"
+                    }
+                  },
+                  {
+                    "key": "step.slide_count",
+                    "value": {
+                      "intValue": "4"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              },
+              {
+                "traceId": "45270bf1eaf070c646acc7dec1532c98",
+                "spanId": "83f122785600d96b",
+                "parentSpanId": "b163d8cc9adf4f33",
+                "name": "node.verify_guardrails",
+                "kind": 1,
+                "startTimeUnixNano": "1797424412524265920",
+                "endTimeUnixNano": "1797424412525265920",
+                "attributes": [
+                  {
+                    "key": "step.attempt",
+                    "value": {
+                      "intValue": "2"
+                    }
+                  },
+                  {
+                    "key": "step.passed",
+                    "value": {
+                      "boolValue": true
+                    }
+                  },
+                  {
+                    "key": "step.violation_count",
+                    "value": {
+                      "intValue": "0"
+                    }
+                  }
+                ],
+                "status": {
+                  "code": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "langfuse": {
+    "traces": [
+      {
+        "id": "live_guarded_v3:01",
+        "name": "policy_eval.guarded",
+        "timestamp": "2026-12-08T19:55:06.812964+00:00",
+        "metadata": {
+          "run_id": "live_guarded_v3",
+          "case_id": "01",
+          "policy_name": "2027년 장애인스포츠강좌이용권 사업",
+          "category": "복지·체육",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": false
+        }
+      },
+      {
+        "id": "live_guarded_v3:02",
+        "name": "policy_eval.guarded",
+        "timestamp": "2026-12-08T19:55:06.812964+00:00",
+        "metadata": {
+          "run_id": "live_guarded_v3",
+          "case_id": "02",
+          "policy_name": "대안교육기관 및 경기도 외 소재 중·고등학교 입학생 교복비 지원",
+          "category": "교육",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": false
+        }
+      },
+      {
+        "id": "live_guarded_v3:03",
+        "name": "policy_eval.guarded",
+        "timestamp": "2026-12-08T19:55:06.812964+00:00",
+        "metadata": {
+          "run_id": "live_guarded_v3",
+          "case_id": "03",
+          "policy_name": "경기경제자유구역 인력채용 홍보 지원사업",
+          "category": "기업지원",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": false
+        }
+      },
+      {
+        "id": "live_guarded_v2:01",
+        "name": "policy_eval.guarded",
+        "timestamp": "2026-12-08T19:49:37.467623+00:00",
+        "metadata": {
+          "run_id": "live_guarded_v2",
+          "case_id": "01",
+          "policy_name": "2027년 장애인스포츠강좌이용권 사업",
+          "category": "복지·체육",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": false
+        }
+      },
+      {
+        "id": "live_guarded_v2:02",
+        "name": "policy_eval.guarded",
+        "timestamp": "2026-12-08T19:49:37.467623+00:00",
+        "metadata": {
+          "run_id": "live_guarded_v2",
+          "case_id": "02",
+          "policy_name": "대안교육기관 및 경기도 외 소재 중·고등학교 입학생 교복비 지원",
+          "category": "교육",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": true
+        }
+      },
+      {
+        "id": "live_guarded_v2:03",
+        "name": "policy_eval.guarded",
+        "timestamp": "2026-12-08T19:49:37.467623+00:00",
+        "metadata": {
+          "run_id": "live_guarded_v2",
+          "case_id": "03",
+          "policy_name": "경기경제자유구역 인력채용 홍보 지원사업",
+          "category": "기업지원",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": true
+        }
+      },
+      {
+        "id": "live_guarded_v1:01",
+        "name": "policy_eval.guarded",
+        "timestamp": "2026-12-08T19:36:38.238402+00:00",
+        "metadata": {
+          "run_id": "live_guarded_v1",
+          "case_id": "01",
+          "policy_name": "2027년 장애인스포츠강좌이용권 사업",
+          "category": "복지·체육",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": false
+        }
+      },
+      {
+        "id": "live_guarded_v1:02",
+        "name": "policy_eval.guarded",
+        "timestamp": "2026-12-08T19:36:38.238402+00:00",
+        "metadata": {
+          "run_id": "live_guarded_v1",
+          "case_id": "02",
+          "policy_name": "대안교육기관 및 경기도 외 소재 중·고등학교 입학생 교복비 지원",
+          "category": "교육",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": true
+        }
+      },
+      {
+        "id": "live_guarded_v1:03",
+        "name": "policy_eval.guarded",
+        "timestamp": "2026-12-08T19:36:38.238402+00:00",
+        "metadata": {
+          "run_id": "live_guarded_v1",
+          "case_id": "03",
+          "policy_name": "경기경제자유구역 인력채용 홍보 지원사업",
+          "category": "기업지원",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": true
+        }
+      },
+      {
+        "id": "live_baseline_v1:01",
+        "name": "policy_eval.baseline",
+        "timestamp": "2026-12-08T19:36:38.227427+00:00",
+        "metadata": {
+          "run_id": "live_baseline_v1",
+          "case_id": "01",
+          "policy_name": "2027년 장애인스포츠강좌이용권 사업",
+          "category": "복지·체육",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": false
+        }
+      },
+      {
+        "id": "live_baseline_v1:02",
+        "name": "policy_eval.baseline",
+        "timestamp": "2026-12-08T19:36:38.227427+00:00",
+        "metadata": {
+          "run_id": "live_baseline_v1",
+          "case_id": "02",
+          "policy_name": "대안교육기관 및 경기도 외 소재 중·고등학교 입학생 교복비 지원",
+          "category": "교육",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": false
+        }
+      },
+      {
+        "id": "live_baseline_v1:03",
+        "name": "policy_eval.baseline",
+        "timestamp": "2026-12-08T19:36:38.227427+00:00",
+        "metadata": {
+          "run_id": "live_baseline_v1",
+          "case_id": "03",
+          "policy_name": "경기경제자유구역 인력채용 홍보 지원사업",
+          "category": "기업지원",
+          "model_id": "apac.amazon.nova-pro-v1:0",
+          "guardrail_passed": true,
+          "recovered_by_retry": false
+        }
+      }
+    ],
+    "observations": [
+      {
+        "id": "span-34",
+        "traceId": "live_guarded_v3:01",
+        "type": "SPAN",
+        "name": "extract_fact_table",
+        "model": null,
+        "usage": {
+          "input": 7690,
+          "output": 1684,
+          "totalCost": 0.011541
+        },
+        "metadata": {
+          "status": "ok",
+          "latency_ms": 12809
+        }
+      },
+      {
+        "id": "span-35",
+        "traceId": "live_guarded_v3:02",
+        "type": "SPAN",
+        "name": "extract_fact_table",
+        "model": null,
+        "usage": {
+          "input": 4972,
+          "output": 1015,
+          "totalCost": 0.007226
+        },
+        "metadata": {
+          "status": "ok",
+          "latency_ms": 6984
+        }
+      },
+      {
+        "id": "span-36",
+        "traceId": "live_guarded_v3:03",
+        "type": "SPAN",
+        "name": "extract_fact_table",
+        "model": null,
+        "usage": {
+          "input": 6802,
+          "output": 1006,
+          "totalCost": 0.008661
+        },
+        "metadata": {
+          "status": "ok",
+          "latency_ms": 7586
+        }
+      },
+      {
+        "id": "span-23",
+        "traceId": "live_guarded_v2:01",
+        "type": "SPAN",
+        "name": "extract_fact_table",
+        "model": null,
+        "usage": {
+          "input": 7673,
+          "output": 1084,
+          "totalCost": 0.009607
+        },
+        "metadata": {
+          "status": "ok",
+          "latency_ms": 8494
+        }
+      },
+      {
+        "id": "span-24",
+        "traceId": "live_guarded_v2:02",
+        "type": "SPAN",
+        "name": "extract_fact_table",
+        "model": null,
+        "usage": {
+          "input": 10110,
+          "output": 3192,
+          "totalCost": 0.018302
+        },
+        "metadata": {
+          "status": "ok",
+          "latency_ms": 23134
+        }
+      },
+      {
+        "id": "span-25",
+        "traceId": "live_guarded_v2:03",
+        "type": "SPAN",
+        "name": "extract_fact_table",
+        "model": null,
+        "usage": {
+          "input": 13663,
+          "output": 1682,
+          "totalCost": 0.016313
+        },
+        "metadata": {
+          "status": "ok",
+          "latency_ms": 12500
+        }
+      },
+      {
+        "id": "span-12",
+        "traceId": "live_guarded_v1:01",
+        "type": "SPAN",
+        "name": "extract_fact_table",
+        "model": null,
+        "usage": {
+          "input": 7176,
+          "output": 2237,
+          "totalCost": 0.012899
+        },
+        "metadata": {
+          "status": "ok",
+          "latency_ms": 12728
+        }
+      },
+      {
+        "id": "span-13",
+        "traceId": "live_guarded_v1:02",
+        "type": "SPAN",
+        "name": "extract_fact_table",
+        "model": null,
+        "usage": {
+          "input": 13512,
+          "output": 5729,
+          "totalCost": 0.029142
+        },
+        "metadata": {
+          "status": "ok",
+          "latency_ms": 28199
+        }
+      },
+      {
+        "id": "span-14",
+        "traceId": "live_guarded_v1:03",
+        "type": "SPAN",
+        "name": "extract_fact_table",
+        "model": null,
+        "usage": {
+          "input": 19004,
+          "output": 4140,
+          "totalCost": 0.028451
+        },
+        "metadata": {
+          "status": "blocked",
+          "latency_ms": 19559
+        }
+      },
+      {
+        "id": "span-1",
+        "traceId": "live_baseline_v1:01",
+        "type": "SPAN",
+        "name": "extract_single",
+        "model": null,
+        "usage": {
+          "input": 3793,
+          "output": 325,
+          "totalCost": 0.004074
+        },
+        "metadata": {
+          "status": "ok",
+          "latency_ms": 3569
+        }
+      },
+      {
+        "id": "span-2",
+        "traceId": "live_baseline_v1:02",
+        "type": "SPAN",
+        "name": "extract_single",
+        "model": null,
+        "usage": {
+          "input": 1075,
+          "output": 334,
+          "totalCost": 0.001929
+        },
+        "metadata": {
+          "status": "ok",
+          "latency_ms": 2185
+        }
+      },
+      {
+        "id": "span-3",
+        "traceId": "live_baseline_v1:03",
+        "type": "SPAN",
+        "name": "extract_single",
+        "model": null,
+        "usage": {
+          "input": 2905,
+          "output": 311,
+          "totalCost": 0.003319
+        },
+        "metadata": {
+          "status": "ok",
+          "latency_ms": 2241
+        }
+      }
+    ]
+  }
+}

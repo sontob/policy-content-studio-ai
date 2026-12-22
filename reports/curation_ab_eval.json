@@ -1,0 +1,1039 @@
+{
+  "total_queries": 25,
+  "embed_provider": "local-ko-hash-384",
+  "summaries": {
+    "baseline_vector_rag": {
+      "system": "baseline_vector_rag",
+      "total_queries": 25,
+      "avg_recall_at_k": 0.42,
+      "avg_filter_precision": 0.15,
+      "overlap_detection_rate": 0.0,
+      "avg_citation_grounding_rate": 1.0,
+      "avg_faithfulness_rate": 0.88,
+      "guardrail_pass_rate": 0.76,
+      "passed_number_leak_rate": 0.0,
+      "avg_latency_ms": 65.3
+    },
+    "hybrid_kg_agent": {
+      "system": "hybrid_kg_agent",
+      "total_queries": 25,
+      "avg_recall_at_k": 0.94,
+      "avg_filter_precision": 1.0,
+      "overlap_detection_rate": 1.0,
+      "avg_citation_grounding_rate": 1.0,
+      "avg_faithfulness_rate": 0.98,
+      "guardrail_pass_rate": 0.96,
+      "passed_number_leak_rate": 0.0,
+      "avg_latency_ms": 97.3
+    }
+  },
+  "by_category": {
+    "filter_curation": {
+      "baseline_vector_rag": {
+        "system": "baseline_vector_rag",
+        "total_queries": 10,
+        "avg_recall_at_k": 0.2833,
+        "avg_filter_precision": 0.15,
+        "overlap_detection_rate": 0.0,
+        "avg_citation_grounding_rate": 1.0,
+        "avg_faithfulness_rate": 0.95,
+        "guardrail_pass_rate": 0.9,
+        "passed_number_leak_rate": 0.0,
+        "avg_latency_ms": 77.5
+      },
+      "hybrid_kg_agent": {
+        "system": "hybrid_kg_agent",
+        "total_queries": 10,
+        "avg_recall_at_k": 0.95,
+        "avg_filter_precision": 1.0,
+        "overlap_detection_rate": 0.0,
+        "avg_citation_grounding_rate": 1.0,
+        "avg_faithfulness_rate": 0.95,
+        "guardrail_pass_rate": 0.9,
+        "passed_number_leak_rate": 0.0,
+        "avg_latency_ms": 86.5
+      }
+    },
+    "semantic_curation": {
+      "baseline_vector_rag": {
+        "system": "baseline_vector_rag",
+        "total_queries": 8,
+        "avg_recall_at_k": 0.9583,
+        "avg_filter_precision": 1.0,
+        "overlap_detection_rate": 0.0,
+        "avg_citation_grounding_rate": 1.0,
+        "avg_faithfulness_rate": 0.9375,
+        "guardrail_pass_rate": 0.875,
+        "passed_number_leak_rate": 0.0,
+        "avg_latency_ms": 61.2
+      },
+      "hybrid_kg_agent": {
+        "system": "hybrid_kg_agent",
+        "total_queries": 8,
+        "avg_recall_at_k": 0.875,
+        "avg_filter_precision": 1.0,
+        "overlap_detection_rate": 0.0,
+        "avg_citation_grounding_rate": 1.0,
+        "avg_faithfulness_rate": 1.0,
+        "guardrail_pass_rate": 1.0,
+        "passed_number_leak_rate": 0.0,
+        "avg_latency_ms": 96.4
+      }
+    },
+    "single_related": {
+      "baseline_vector_rag": {
+        "system": "baseline_vector_rag",
+        "total_queries": 7,
+        "avg_recall_at_k": 0.0,
+        "avg_filter_precision": 1.0,
+        "overlap_detection_rate": 0.0,
+        "avg_citation_grounding_rate": 1.0,
+        "avg_faithfulness_rate": 0.7143,
+        "guardrail_pass_rate": 0.4286,
+        "passed_number_leak_rate": 0.0,
+        "avg_latency_ms": 52.6
+      },
+      "hybrid_kg_agent": {
+        "system": "hybrid_kg_agent",
+        "total_queries": 7,
+        "avg_recall_at_k": 1.0,
+        "avg_filter_precision": 1.0,
+        "overlap_detection_rate": 1.0,
+        "avg_citation_grounding_rate": 1.0,
+        "avg_faithfulness_rate": 1.0,
+        "guardrail_pass_rate": 1.0,
+        "passed_number_leak_rate": 0.0,
+        "avg_latency_ms": 113.9
+      }
+    }
+  },
+  "cases": {
+    "baseline_vector_rag": [
+      {
+        "query_id": "FC_01",
+        "category": "filter_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_10",
+          "DEV_08",
+          "PBLN_000000000128252",
+          "DEV_07"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": 0.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 81
+      },
+      {
+        "query_id": "FC_02",
+        "category": "filter_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_04",
+          "PBLN_000000000128260",
+          "PBLN_000000000128251",
+          "PBLN_000000000128204"
+        ],
+        "recall_at_k": 0.25,
+        "filter_precision": 0.25,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 95
+      },
+      {
+        "query_id": "FC_03",
+        "category": "filter_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_10",
+          "DEV_08",
+          "DEV_09",
+          "PBLN_000000000128251"
+        ],
+        "recall_at_k": 0.3333,
+        "filter_precision": 0.25,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 50
+      },
+      {
+        "query_id": "FC_04",
+        "category": "filter_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "PBLN_000000000128237",
+          "PBLN_000000000128258",
+          "PBLN_000000000128238",
+          "PBLN_000000000128263"
+        ],
+        "recall_at_k": 0.5,
+        "filter_precision": 0.25,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 0.5,
+        "guardrail_passed": false,
+        "number_hallucination_leak": true,
+        "latency_ms": 55
+      },
+      {
+        "query_id": "FC_05",
+        "category": "filter_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_08",
+          "DEV_10",
+          "PBLN_000000000128235",
+          "PBLN_000000000128252"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": 0.25,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 61
+      },
+      {
+        "query_id": "FC_06",
+        "category": "filter_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_09",
+          "DEV_08",
+          "DEV_10",
+          "PBLN_000000000128261"
+        ],
+        "recall_at_k": 0.5,
+        "filter_precision": 0.25,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 82
+      },
+      {
+        "query_id": "FC_07",
+        "category": "filter_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "PBLN_000000000128216",
+          "PBLN_000000000128287",
+          "PBLN_000000000128227",
+          "PBLN_000000000128222"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": 0.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 59
+      },
+      {
+        "query_id": "FC_08",
+        "category": "filter_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_10",
+          "PBLN_000000000128237",
+          "PBLN_000000000128238",
+          "PBLN_000000000128220"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": 0.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 54
+      },
+      {
+        "query_id": "FC_09",
+        "category": "filter_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_10",
+          "PBLN_000000000128262",
+          "PBLN_000000000128261",
+          "DEV_06"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": 0.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 183
+      },
+      {
+        "query_id": "FC_10",
+        "category": "filter_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "PBLN_000000000128227",
+          "PBLN_000000000128287",
+          "PBLN_000000000128222",
+          "PBLN_000000000128216"
+        ],
+        "recall_at_k": 0.25,
+        "filter_precision": 0.25,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 55
+      },
+      {
+        "query_id": "SC_01",
+        "category": "semantic_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_11",
+          "DEV_09",
+          "PBLN_000000000128236",
+          "DEV_08"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 50
+      },
+      {
+        "query_id": "SC_02",
+        "category": "semantic_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_01",
+          "DEV_05",
+          "PBLN_000000000128202",
+          "PBLN_000000000128260"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 51
+      },
+      {
+        "query_id": "SC_03",
+        "category": "semantic_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "PBLN_000000000128205",
+          "PBLN_000000000128236",
+          "PBLN_000000000128258",
+          "DEV_03"
+        ],
+        "recall_at_k": 0.6667,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 115
+      },
+      {
+        "query_id": "SC_04",
+        "category": "semantic_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_10",
+          "DEV_02",
+          "PBLN_000000000128299",
+          "DEV_08"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 52
+      },
+      {
+        "query_id": "SC_05",
+        "category": "semantic_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_07",
+          "PBLN_000000000128281",
+          "PBLN_000000000128209"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 40
+      },
+      {
+        "query_id": "SC_06",
+        "category": "semantic_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_03",
+          "PBLN_000000000128239",
+          "DEV_06",
+          "PBLN_000000000128304"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 51
+      },
+      {
+        "query_id": "SC_07",
+        "category": "semantic_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_10",
+          "PBLN_000000000128285",
+          "PBLN_000000000128239",
+          "PBLN_000000000128292"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 0.5,
+        "guardrail_passed": false,
+        "number_hallucination_leak": true,
+        "latency_ms": 51
+      },
+      {
+        "query_id": "SC_08",
+        "category": "semantic_curation",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "DEV_08"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 80
+      },
+      {
+        "query_id": "SR_01",
+        "category": "single_related",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "PBLN_000000000128303",
+          "PBLN_000000000128262",
+          "PBLN_000000000128241",
+          "PBLN_000000000128194"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": null,
+        "overlap_detected": false,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 0.5,
+        "guardrail_passed": false,
+        "number_hallucination_leak": true,
+        "latency_ms": 54
+      },
+      {
+        "query_id": "SR_02",
+        "category": "single_related",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "PBLN_000000000128241",
+          "PBLN_000000000128303",
+          "PBLN_000000000128242",
+          "PBLN_000000000128194"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": null,
+        "overlap_detected": false,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 0.5,
+        "guardrail_passed": false,
+        "number_hallucination_leak": true,
+        "latency_ms": 53
+      },
+      {
+        "query_id": "SR_03",
+        "category": "single_related",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "PBLN_000000000128303",
+          "PBLN_000000000128262",
+          "PBLN_000000000128241",
+          "DEV_09"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": null,
+        "overlap_detected": false,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 54
+      },
+      {
+        "query_id": "SR_04",
+        "category": "single_related",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "PBLN_000000000128303",
+          "PBLN_000000000128262",
+          "PBLN_000000000128241",
+          "DEV_04"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 53
+      },
+      {
+        "query_id": "SR_05",
+        "category": "single_related",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "PBLN_000000000128303",
+          "PBLN_000000000128241",
+          "PBLN_000000000128262",
+          "PBLN_000000000128242"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 0.5,
+        "guardrail_passed": false,
+        "number_hallucination_leak": true,
+        "latency_ms": 54
+      },
+      {
+        "query_id": "SR_06",
+        "category": "single_related",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "PBLN_000000000128303",
+          "PBLN_000000000128262",
+          "PBLN_000000000128194",
+          "PBLN_000000000128241"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 0.5,
+        "guardrail_passed": false,
+        "number_hallucination_leak": true,
+        "latency_ms": 54
+      },
+      {
+        "query_id": "SR_07",
+        "category": "single_related",
+        "system": "baseline_vector_rag",
+        "selected_policy_ids": [
+          "PBLN_000000000128303",
+          "PBLN_000000000128264",
+          "DEV_04",
+          "PBLN_000000000128262"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 46
+      }
+    ],
+    "hybrid_kg_agent": [
+      {
+        "query_id": "FC_01",
+        "category": "filter_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "PBLN_000000000128256",
+          "PBLN_000000000128251",
+          "PBLN_000000000128213",
+          "PBLN_000000000128203"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": 1.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 120
+      },
+      {
+        "query_id": "FC_02",
+        "category": "filter_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "PBLN_000000000128246",
+          "DEV_02",
+          "DEV_01",
+          "DEV_04"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": 1.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 105
+      },
+      {
+        "query_id": "FC_03",
+        "category": "filter_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "PBLN_000000000128256",
+          "PBLN_000000000128251",
+          "PBLN_000000000128260"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": 1.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 99
+      },
+      {
+        "query_id": "FC_04",
+        "category": "filter_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "PBLN_000000000128258"
+        ],
+        "recall_at_k": 0.5,
+        "filter_precision": 1.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 44
+      },
+      {
+        "query_id": "FC_05",
+        "category": "filter_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_08"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": 1.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 38
+      },
+      {
+        "query_id": "FC_06",
+        "category": "filter_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_09",
+          "PBLN_000000000128293"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": 1.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 63
+      },
+      {
+        "query_id": "FC_07",
+        "category": "filter_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "PBLN_000000000128246",
+          "PBLN_000000000128273",
+          "PBLN_000000000128229"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": 1.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 0.5,
+        "guardrail_passed": false,
+        "number_hallucination_leak": false,
+        "latency_ms": 108
+      },
+      {
+        "query_id": "FC_08",
+        "category": "filter_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_01",
+          "DEV_05",
+          "PBLN_000000000128253",
+          "PBLN_000000000128281"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": 1.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 110
+      },
+      {
+        "query_id": "FC_09",
+        "category": "filter_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_01",
+          "DEV_03"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": 1.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 70
+      },
+      {
+        "query_id": "FC_10",
+        "category": "filter_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "PBLN_000000000128261",
+          "PBLN_000000000128218",
+          "PBLN_000000000128287",
+          "PBLN_000000000128204"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": 1.0,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 108
+      },
+      {
+        "query_id": "SC_01",
+        "category": "semantic_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_09",
+          "PBLN_000000000128256",
+          "DEV_08",
+          "DEV_11"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 113
+      },
+      {
+        "query_id": "SC_02",
+        "category": "semantic_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_01",
+          "DEV_05"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 63
+      },
+      {
+        "query_id": "SC_03",
+        "category": "semantic_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "PBLN_000000000128208",
+          "PBLN_000000000128257",
+          "PBLN_000000000128218",
+          "PBLN_000000000128224"
+        ],
+        "recall_at_k": 0.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 106
+      },
+      {
+        "query_id": "SC_04",
+        "category": "semantic_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "PBLN_000000000128223",
+          "PBLN_000000000128205",
+          "DEV_02",
+          "DEV_01"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 107
+      },
+      {
+        "query_id": "SC_05",
+        "category": "semantic_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "PBLN_000000000128261",
+          "PBLN_000000000128234",
+          "PBLN_000000000128195",
+          "DEV_07"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 115
+      },
+      {
+        "query_id": "SC_06",
+        "category": "semantic_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_03"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 42
+      },
+      {
+        "query_id": "SC_07",
+        "category": "semantic_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_09",
+          "DEV_08",
+          "DEV_10",
+          "PBLN_000000000128201"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 112
+      },
+      {
+        "query_id": "SC_08",
+        "category": "semantic_curation",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_09",
+          "PBLN_000000000128256",
+          "DEV_08",
+          "DEV_11"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 113
+      },
+      {
+        "query_id": "SR_01",
+        "category": "single_related",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_01",
+          "DEV_02",
+          "DEV_05"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": true,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 92
+      },
+      {
+        "query_id": "SR_02",
+        "category": "single_related",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_02",
+          "DEV_01",
+          "DEV_05"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": true,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 93
+      },
+      {
+        "query_id": "SR_03",
+        "category": "single_related",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_05",
+          "DEV_02",
+          "DEV_01"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": true,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 93
+      },
+      {
+        "query_id": "SR_04",
+        "category": "single_related",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_08",
+          "DEV_09",
+          "DEV_11"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 95
+      },
+      {
+        "query_id": "SR_05",
+        "category": "single_related",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "DEV_09",
+          "DEV_08"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 139
+      },
+      {
+        "query_id": "SR_06",
+        "category": "single_related",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "PBLN_000000000128258",
+          "PBLN_000000000128237",
+          "PBLN_000000000128236",
+          "PBLN_000000000128244"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 141
+      },
+      {
+        "query_id": "SR_07",
+        "category": "single_related",
+        "system": "hybrid_kg_agent",
+        "selected_policy_ids": [
+          "PBLN_000000000128205",
+          "PBLN_000000000128263",
+          "PBLN_000000000128236",
+          "PBLN_000000000128237"
+        ],
+        "recall_at_k": 1.0,
+        "filter_precision": null,
+        "overlap_detected": null,
+        "citation_grounding_rate": 1.0,
+        "faithfulness_rate": 1.0,
+        "guardrail_passed": true,
+        "number_hallucination_leak": false,
+        "latency_ms": 144
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "01",
+    "filename": "01_8_고양시_장애인스포츠강좌이용권(11.27마감).hwp.txt",
+    "title": "8_고양시_장애인스포츠강좌이용권(11.27마감).hwp",
+    "source": "storage/runs/run_1794753003416/notice.json",
+    "char_count": 3246
+  },
+  {
+    "id": "02",
+    "filename": "02_9_고양시_대안교육기관_등_교복지원(12.11마감).hwp.txt",
+    "title": "9_고양시_대안교육기관_등_교복지원(12.11마감).hwp",
+    "source": "storage/runs/run_1794777619144/notice.json",
+    "char_count": 878
+  },
+  {
+    "id": "03",
+    "filename": "03_3_경기경제자유구역_인력채용_홍보_지원(11.30마감).hwpx.txt",
+    "title": "3_경기경제자유구역_인력채용_홍보_지원(11.30마감).hwpx",
+    "source": "storage/runs/run_1794782413576/notice.json",
+    "char_count": 2380
+  },
+  {
+    "id": "04",
+    "filename": "04_「Age-Tech_종합지원센터_지원사업」_컨설팅_참여기업_모집_공고.txt",
+    "title": "「Age-Tech 종합지원센터 지원사업」 컨설팅 참여기업 모집 공고",
+    "source": "storage/runs/run_1795469985428/notice.json",
+    "char_count": 1059
+  },
+  {
+    "id": "05",
+    "filename": "05_-_2027년_스포츠강좌이용권_사업_안내_-.txt",
+    "title": "- 2027년 스포츠강좌이용권 사업 안내 -",
+    "source": "storage/runs/run_1795470191914/notice.json",
+    "char_count": 3252
+  },
+  {
+    "id": "06",
+    "filename": "06_(재)포항테크노파크_공고_제2026_-_262호.txt",
+    "title": "(재)포항테크노파크 공고 제2026 - 262호",
+    "source": "storage/runs/run_1795520000006/notice.json",
+    "char_count": 4914
+  },
+  {
+    "id": "07",
+    "filename": "07_2027_미국_바이오_전시회_(BIO_USA_2027).txt",
+    "title": "2027 미국 바이오 전시회 (BIO USA 2027)",
+    "source": "storage/runs/run_1795520000009/notice.json",
+    "char_count": 4298
+  },
+  {
+    "id": "08",
+    "filename": "08_2026년_하반기_김제시『청년_및_신혼부부.txt",
+    "title": "2026년 하반기 김제시『청년 및 신혼부부",
+    "source": "storage/runs/run_1795520000010/notice.json",
+    "char_count": 7000
+  },
+  {
+    "id": "09",
+    "filename": "09_서울특별시_공고_제2026-1440호.txt",
+    "title": "서울특별시 공고 제2026-1440호",
+    "source": "storage/runs/run_1795520000012/notice.json",
+    "char_count": 10613
+  },
+  {
+    "id": "10",
+    "filename": "10_kpass-notice.txt",
+    "title": "kpass-notice",
+    "source": "tests/fixtures/kpass-notice.txt",
+    "char_count": 505
+  },
+  {
+    "id": "11",
+    "filename": "11_youth-rent-notice.txt",
+    "title": "youth-rent-notice",
+    "source": "tests/fixtures/youth-rent-notice.txt",
+    "char_count": 492
+  }
+]

@@ -1,0 +1,343 @@
+[
+  {
+    "query_id": "FC_01",
+    "category": "filter_curation",
+    "query": "2026년 12월 마감 청년 지원사업 비교 숏폼 기획해 줘",
+    "required_filters": {
+      "target": "청년",
+      "deadline_month": "2026-12"
+    },
+    "expected_policy_ids": [
+      "PBLN_000000000128256",
+      "PBLN_000000000128251",
+      "PBLN_000000000128213",
+      "PBLN_000000000128203",
+      "PBLN_000000000128205",
+      "PBLN_000000000128225",
+      "PBLN_000000000128244",
+      "PBLN_000000000128258",
+      "PBLN_000000000128263",
+      "PBLN_000000000128224",
+      "PBLN_000000000128214",
+      "PBLN_000000000128233",
+      "PBLN_000000000128236",
+      "PBLN_000000000128237",
+      "PBLN_000000000128238",
+      "PBLN_000000000128260",
+      "PBLN_000000000128291",
+      "PBLN_000000000128293",
+      "PBLN_000000000128304"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "FC_02",
+    "category": "filter_curation",
+    "query": "경기 복지·체육 지원사업 비교 카드뉴스 기획해 줘",
+    "required_filters": {
+      "region": "경기",
+      "domain": "복지·체육"
+    },
+    "expected_policy_ids": [
+      "PBLN_000000000128246",
+      "DEV_02",
+      "DEV_01",
+      "DEV_04"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "FC_03",
+    "category": "filter_curation",
+    "query": "경남 청년 지원사업 비교 정리해 줘",
+    "required_filters": {
+      "region": "경남",
+      "target": "청년"
+    },
+    "expected_policy_ids": [
+      "PBLN_000000000128256",
+      "PBLN_000000000128251",
+      "PBLN_000000000128260"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "FC_04",
+    "category": "filter_curation",
+    "query": "경북 청년 어촌 정착 지원사업 비교해 줘",
+    "required_filters": {
+      "region": "경북",
+      "target": "청년"
+    },
+    "expected_policy_ids": [
+      "PBLN_000000000128266",
+      "PBLN_000000000128258"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "FC_05",
+    "category": "filter_curation",
+    "query": "전북 주거 지원사업 비교 숏폼 기획해 줘",
+    "required_filters": {
+      "region": "전북",
+      "domain": "주거"
+    },
+    "expected_policy_ids": [
+      "DEV_08"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "FC_06",
+    "category": "filter_curation",
+    "query": "서울 청년 주거 지원사업 비교 정리해 줘",
+    "required_filters": {
+      "region": "서울",
+      "target": "청년",
+      "domain": "주거"
+    },
+    "expected_policy_ids": [
+      "DEV_09",
+      "PBLN_000000000128293"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "FC_07",
+    "category": "filter_curation",
+    "query": "부산 중소기업 지원사업 비교해 줘",
+    "required_filters": {
+      "region": "부산",
+      "target": "중소기업"
+    },
+    "expected_policy_ids": [
+      "PBLN_000000000128246",
+      "PBLN_000000000128273",
+      "PBLN_000000000128229"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "FC_08",
+    "category": "filter_curation",
+    "query": "자부담 조건이 있는 지원사업 비교 숏폼 기획해 줘",
+    "required_filters": {
+      "constraint": "자부담필수"
+    },
+    "expected_policy_ids": [
+      "DEV_01",
+      "DEV_05",
+      "PBLN_000000000128253",
+      "PBLN_000000000128281"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "FC_09",
+    "category": "filter_curation",
+    "query": "2026년 11월 마감 지원사업 비교 정리해 줘",
+    "required_filters": {
+      "deadline_month": "2026-11"
+    },
+    "expected_policy_ids": [
+      "DEV_01",
+      "DEV_03"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "FC_10",
+    "category": "filter_curation",
+    "query": "2026년 12월 마감 중소기업 수출 지원사업 비교해 줘",
+    "required_filters": {
+      "target": "중소기업",
+      "domain": "수출·해외진출",
+      "deadline_month": "2026-12"
+    },
+    "expected_policy_ids": [
+      "PBLN_000000000128261",
+      "PBLN_000000000128218",
+      "PBLN_000000000128287",
+      "PBLN_000000000128204",
+      "PBLN_000000000128282",
+      "PBLN_000000000128207",
+      "PBLN_000000000128219",
+      "PBLN_000000000128235",
+      "PBLN_000000000128247",
+      "PBLN_000000000128274",
+      "PBLN_000000000128281",
+      "PBLN_000000000128288"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SC_01",
+    "category": "semantic_curation",
+    "query": "월세 주거비 부담 덜어주는 청년 지원금 비교",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_11",
+      "DEV_09"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SC_02",
+    "category": "semantic_curation",
+    "query": "장애인 스포츠 강좌 수강료 바우처 지원",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_01",
+      "DEV_05"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SC_03",
+    "category": "semantic_curation",
+    "query": "어업 창업 정착 지원금 월 110만원 비교",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "PBLN_000000000128258",
+      "PBLN_000000000128205",
+      "PBLN_000000000128203"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SC_04",
+    "category": "semantic_curation",
+    "query": "고양시 대안교육 교복 지원사업 안내",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_02"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SC_05",
+    "category": "semantic_curation",
+    "query": "미국 바이오 해외 전시회 참가 기업 지원",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_07"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SC_06",
+    "category": "semantic_curation",
+    "query": "경기경제자유구역 인력 채용 홍보 지원",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_03"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SC_07",
+    "category": "semantic_curation",
+    "query": "대중교통비 환급 K-패스 교통 지원",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_10"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SC_08",
+    "category": "semantic_curation",
+    "query": "청년 신혼부부 주택 전세자금 대출이자 지원",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_08"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SR_01",
+    "category": "single_related",
+    "query": "DEV_01 공고 숏폼과 카드뉴스 제작 전 유사 사업과 중복지원 주의사항 정리해 줘",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_01",
+      "DEV_02",
+      "DEV_05"
+    ],
+    "expect_overlap_warning": true
+  },
+  {
+    "query_id": "SR_02",
+    "category": "single_related",
+    "query": "DEV_02 공고 숏폼과 카드뉴스 제작 전 유사 사업과 중복지원 주의사항 정리해 줘",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_02",
+      "DEV_01",
+      "DEV_05"
+    ],
+    "expect_overlap_warning": true
+  },
+  {
+    "query_id": "SR_03",
+    "category": "single_related",
+    "query": "DEV_05 공고 숏폼과 카드뉴스 제작 전 유사 사업과 중복지원 주의사항 정리해 줘",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_05",
+      "DEV_02",
+      "DEV_01"
+    ],
+    "expect_overlap_warning": true
+  },
+  {
+    "query_id": "SR_04",
+    "category": "single_related",
+    "query": "DEV_08 공고 숏폼과 카드뉴스 제작 전 유사 사업과 중복지원 주의사항 정리해 줘",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_08",
+      "DEV_09",
+      "DEV_11"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SR_05",
+    "category": "single_related",
+    "query": "DEV_09 공고 숏폼과 카드뉴스 제작 전 유사 사업과 중복지원 주의사항 정리해 줘",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "DEV_09",
+      "DEV_08"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SR_06",
+    "category": "single_related",
+    "query": "PBLN_000000000128258 공고 숏폼과 카드뉴스 제작 전 유사 사업과 중복지원 주의사항 정리해 줘",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "PBLN_000000000128258",
+      "PBLN_000000000128237",
+      "PBLN_000000000128236",
+      "PBLN_000000000128244"
+    ],
+    "expect_overlap_warning": false
+  },
+  {
+    "query_id": "SR_07",
+    "category": "single_related",
+    "query": "PBLN_000000000128205 공고 숏폼과 카드뉴스 제작 전 유사 사업과 중복지원 주의사항 정리해 줘",
+    "required_filters": {},
+    "expected_policy_ids": [
+      "PBLN_000000000128205",
+      "PBLN_000000000128263",
+      "PBLN_000000000128236",
+      "PBLN_000000000128237"
+    ],
+    "expect_overlap_warning": false
+  }
+]

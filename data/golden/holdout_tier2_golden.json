@@ -1,0 +1,134 @@
+[
+  {
+    "id": "PBLN_000000000128271",
+    "notice_file": "PBLN_000000000128271.txt",
+    "policy_name": "나주시 2027년 농산물 중형 저온저장고 설치 지원사업",
+    "issuer": "전남광주통합특별시 · 나주시",
+    "category": "농업·시설",
+    "required_numbers": [2, 66, 20, 2027],
+    "required_keywords": ["나주시", "저온저장고", "방문", "행정복지센터"],
+    "has_exclusions": false,
+    "sample_quote": "2ha 이상 원예농산물 재배농가ㆍ농업법인ㆍ생산자단체"
+  },
+  {
+    "id": "PBLN_000000000128194",
+    "notice_file": "PBLN_000000000128194.txt",
+    "policy_name": "2027년 조달청 우수제품 지정계획",
+    "issuer": "조달청",
+    "category": "조달·인증",
+    "required_numbers": [2027],
+    "required_keywords": ["조달청", "우수제품", "온라인", "소프트웨어"],
+    "has_exclusions": false,
+    "sample_quote": "조달청 우수제품 지정 지원"
+  },
+  {
+    "id": "PBLN_000000000128293",
+    "notice_file": "PBLN_000000000128293.txt",
+    "policy_name": "강동구 2027년 명일전통시장 청년점포(2ㆍ3호점) 운영자 모집",
+    "issuer": "서울특별시 · 강동구",
+    "category": "청년·소상공인",
+    "required_numbers": [19, 39, 2027],
+    "required_keywords": ["명일전통시장", "청년점포", "임차료", "이메일"],
+    "has_exclusions": false,
+    "sample_quote": "만19~39세 이하인 자"
+  },
+  {
+    "id": "PBLN_000000000128211",
+    "notice_file": "PBLN_000000000128211.txt",
+    "policy_name": "2026년 5차 동물세포기반 백신 공공 CDMO 전략적 육성 및 바이오텍 생산지원 사업",
+    "issuer": "산업통상부 · 동물세포실증지원센터",
+    "category": "바이오·R&D",
+    "required_numbers": [350000000, 2026],
+    "required_keywords": ["백신", "바이오", "이메일", "제조공정"],
+    "has_exclusions": false,
+    "sample_quote": "기업당 정부지원금 최대 3.5억원"
+  },
+  {
+    "id": "PBLN_000000000128243",
+    "notice_file": "PBLN_000000000128243.txt",
+    "policy_name": "광양시 2026년 3차 소규모 사업장 사물인터넷 측정기기 설치 지원사업",
+    "issuer": "전남광주통합특별시 · 광양시",
+    "category": "환경·제조",
+    "required_numbers": [2026, 17],
+    "required_keywords": ["광양시", "사물인터넷", "중ㆍ소기업", "방문"],
+    "has_exclusions": false,
+    "sample_quote": "사물인터넷(IoT) 측정기기 설치 지원"
+  },
+  {
+    "id": "PBLN_000000000128222",
+    "notice_file": "PBLN_000000000128222.txt",
+    "policy_name": "2026년 2차 ICT 중소기업 정보보호 지원 사업 전북지역 기업 모집",
+    "issuer": "전북특별자치도 · 전북테크노파크",
+    "category": "ICT·보안",
+    "required_numbers": [2026, 11],
+    "required_keywords": ["전북", "중소기업", "정보보호", "이메일"],
+    "has_exclusions": false,
+    "sample_quote": "(SECaaS 패키지) SECaaS 패키지 이용 지원 및 월간 리포트 제공 지원"
+  },
+  {
+    "id": "PBLN_000000000128268",
+    "notice_file": "PBLN_000000000128268.txt",
+    "policy_name": "서귀포시 2026년 1인 여성 소상공인 출산급여 지원사업",
+    "issuer": "제주특별자치도 · 서귀포시",
+    "category": "복지·출산",
+    "required_numbers": [300000, 900000, 12000000, 6],
+    "required_keywords": ["소상공인", "출산급여", "고용보험", "방문"],
+    "has_exclusions": true,
+    "sample_quote": "월 한도 30만원 내 3개월간 지급, 총 90만원 한도"
+  },
+  {
+    "id": "PBLN_000000000128264",
+    "notice_file": "PBLN_000000000128264.txt",
+    "policy_name": "2027년 1차 소상공인 민간아이돌봄서비스 이용 가구 모집",
+    "issuer": "서울특별시 · 서울시여성가족재단",
+    "category": "돌봄·소상공인",
+    "required_numbers": [3600000, 5400000, 4],
+    "required_keywords": ["소상공인", "민간아이돌봄서비스", "야간근로자", "온라인"],
+    "has_exclusions": false,
+    "sample_quote": "아동 1명 최대 360만 원, 2명 540만 원 지원"
+  },
+  {
+    "id": "PBLN_000000000128258",
+    "notice_file": "PBLN_000000000128258.txt",
+    "policy_name": "경주시 2027년 청년어촌정착지원사업",
+    "issuer": "경상북도 · 경주시",
+    "category": "수산·청년",
+    "required_numbers": [18, 40, 3, 1100000, 1000000, 900000],
+    "required_keywords": ["경주시", "청년어촌정착", "방문", "독립경영"],
+    "has_exclusions": false,
+    "sample_quote": "1년차(2026.1.1 이후 등록자 ～ 2027년 예정자) : 월 110만원"
+  },
+  {
+    "id": "PBLN_000000000128217",
+    "notice_file": "PBLN_000000000128217.txt",
+    "policy_name": "안산시 2027년 수산자원보호 직접직불제 사업",
+    "issuer": "경기도 · 안산시",
+    "category": "수산·직불제",
+    "required_numbers": [2, 2027],
+    "required_keywords": ["안산시", "수산자원보호", "어업인", "방문"],
+    "has_exclusions": false,
+    "sample_quote": "수산자원보호 직불금 지원"
+  },
+  {
+    "id": "PBLN_000000000128249",
+    "notice_file": "PBLN_000000000128249.txt",
+    "policy_name": "2026년 지역거점 AX 혁신 기술개발 사업",
+    "issuer": "산업통상부 · 대구디지털혁신진흥원",
+    "category": "AI·R&D",
+    "required_numbers": [2026, 9],
+    "required_keywords": ["휴머노이드", "기업부설연구소", "연구개발비", "온라인"],
+    "has_exclusions": true,
+    "sample_quote": "휴머노이드 제품 개발 연구개발비 지원"
+  },
+  {
+    "id": "PBLN_000000000128288",
+    "notice_file": "PBLN_000000000128288.txt",
+    "policy_name": "2027년 신성장 분야 혁신기업 육성 참여기업 모집",
+    "issuer": "중소벤처기업부 · 중소벤처기업진흥공단",
+    "category": "창업·혁신기업",
+    "required_numbers": [3, 5, 2027],
+    "required_keywords": ["중소기업", "신성장", "컨설팅", "온라인"],
+    "has_exclusions": false,
+    "sample_quote": "최근 3년간 매출액 또는 고용인원의 연평균 증가율이 5% 이상인 경우"
+  }
+]

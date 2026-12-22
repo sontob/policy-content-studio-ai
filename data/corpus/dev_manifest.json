@@ -1,0 +1,812 @@
+[
+  {
+    "id": "DEV_01",
+    "filename": "DEV_01.txt",
+    "title": "8_고양시_장애인스포츠강좌이용권(11.27마감).hwp",
+    "category": "복지·체육",
+    "source": "existing_11",
+    "content_hash": "9b461db09db5ec6ac836227f9390e1a653d9785153e15685b5e02b4ccd1ca630",
+    "char_count": 3246,
+    "split": "dev"
+  },
+  {
+    "id": "DEV_02",
+    "filename": "DEV_02.txt",
+    "title": "9_고양시_대안교육기관_등_교복지원(12.11마감).hwp",
+    "category": "교육",
+    "source": "existing_11",
+    "content_hash": "13fcbfb4bccb358bfc0b649bbeae600f384b20432d7f6b393ce3d3599275903c",
+    "char_count": 878,
+    "split": "dev"
+  },
+  {
+    "id": "DEV_03",
+    "filename": "DEV_03.txt",
+    "title": "3_경기경제자유구역_인력채용_홍보_지원(11.30마감).hwpx",
+    "category": "기업지원",
+    "source": "existing_11",
+    "content_hash": "d6c38ca4d6cd00bf583577e34245773e0bed7f11d88307e587845fafabf0b840",
+    "char_count": 2380,
+    "split": "dev"
+  },
+  {
+    "id": "DEV_04",
+    "filename": "DEV_04.txt",
+    "title": "「Age-Tech 종합지원센터 지원사업」 컨설팅 참여기업 모집 공고",
+    "category": "기업지원",
+    "source": "existing_11",
+    "content_hash": "6e32df64bc00eba6a0e221db0ff698c66258e401f018b7bbbe22cddb8ebaae11",
+    "char_count": 1059,
+    "split": "dev"
+  },
+  {
+    "id": "DEV_05",
+    "filename": "DEV_05.txt",
+    "title": "- 2027년 스포츠강좌이용권 사업 안내 -",
+    "category": "복지·체육",
+    "source": "existing_11",
+    "content_hash": "e7985b77264c1d8aeb86488d0ef3e082d6e752f33b3e19ff7ae11ac6782269d7",
+    "char_count": 3252,
+    "split": "dev"
+  },
+  {
+    "id": "DEV_06",
+    "filename": "DEV_06.txt",
+    "title": "(재)포항테크노파크 공고 제2026 - 262호",
+    "category": "기업지원",
+    "source": "existing_11",
+    "content_hash": "587951bfbee25e0156e2097d97d0e9e1f00328dab8b08616f5bbb79a26552896",
+    "char_count": 4914,
+    "split": "dev"
+  },
+  {
+    "id": "DEV_07",
+    "filename": "DEV_07.txt",
+    "title": "2027 미국 바이오 전시회 (BIO USA 2027)",
+    "category": "기업지원",
+    "source": "existing_11",
+    "content_hash": "00690fbac316b541fe524da10fed3d3edea0666b93113faed30e248ceb878a37",
+    "char_count": 4298,
+    "split": "dev"
+  },
+  {
+    "id": "DEV_08",
+    "filename": "DEV_08.txt",
+    "title": "2026년 하반기 김제시『청년 및 신혼부부",
+    "category": "주거·청년",
+    "source": "existing_11",
+    "content_hash": "6b9e48b526be8d0644b1b9b5eada97621ad207178465235a55923c0f36b594a9",
+    "char_count": 7000,
+    "split": "dev"
+  },
+  {
+    "id": "DEV_09",
+    "filename": "DEV_09.txt",
+    "title": "서울특별시 공고 제2026-1440호",
+    "category": "주거·청년",
+    "source": "existing_11",
+    "content_hash": "ac2952e2dd8658ae83094f9175ed53d9b6b8b886e3fe2a2feff6eb14e36e8a4f",
+    "char_count": 10613,
+    "split": "dev"
+  },
+  {
+    "id": "DEV_10",
+    "filename": "DEV_10.txt",
+    "title": "kpass-notice",
+    "category": "교통",
+    "source": "existing_11",
+    "content_hash": "f5854944a384b4e62da915fa472a08a097b8ad251f277b4dafd11a99ebb145ea",
+    "char_count": 505,
+    "split": "dev"
+  },
+  {
+    "id": "DEV_11",
+    "filename": "DEV_11.txt",
+    "title": "youth-rent-notice",
+    "category": "주거·청년",
+    "source": "existing_11",
+    "content_hash": "4b77bc396798bc8edbc23e85b13c08b51ba8e59be7bf12883bc5cac68a648fac",
+    "char_count": 492,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128295",
+    "filename": "PBLN_000000000128295.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "e1b2272b6bf606c785c52ab95968ca28fd6bc69b05fcb14a6517f65738ca8ccb",
+    "char_count": 420,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128252",
+    "filename": "PBLN_000000000128252.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "8f0783ac279dd4047608626562d684d80d0dfc840bf3ee40bb947c9cc4cd0811",
+    "char_count": 574,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128238",
+    "filename": "PBLN_000000000128238.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "b648d61ef57f5b630fc0e1915a71799bd4fe471c8bdbebfe78bc155b3b65673a",
+    "char_count": 427,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128234",
+    "filename": "PBLN_000000000128234.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "0027e5d086f09f8f034a9719eb40184be3711f9999a3b76ac6b9155914d306c5",
+    "char_count": 773,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128221",
+    "filename": "PBLN_000000000128221.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "91f2799ffa9fcea9c0b03f38ed6b57b14cf5f29070de410b719137a80a7d49e8",
+    "char_count": 477,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128256",
+    "filename": "PBLN_000000000128256.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "6145fcb2c9176af325f3a14afebd485817506a30b6d7184a35affab0aa7c8178",
+    "char_count": 641,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128190",
+    "filename": "PBLN_000000000128190.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "6da69bb19608b983341971299b7b9b07a309afa7958aed8ef1129ea8cbd91581",
+    "char_count": 432,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128246",
+    "filename": "PBLN_000000000128246.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "7196a21d2352bdc419df6f9f9de5f7c5b0a39eeab7780e6453e0f68eb65f9d81",
+    "char_count": 617,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128209",
+    "filename": "PBLN_000000000128209.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "b80b064db94cc369260ef1427443e148ae388a5ec9ca23174118d062d2a1a394",
+    "char_count": 934,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128291",
+    "filename": "PBLN_000000000128291.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "96d63bfe5962a381b68ec863e0df81d8f6416d273d426afda98e5e49d936d117",
+    "char_count": 626,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128265",
+    "filename": "PBLN_000000000128265.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "d97be265250bffc0a433bc6ef0f6d034662fcdcd1f14e5d30a76bbea191c8411",
+    "char_count": 692,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128280",
+    "filename": "PBLN_000000000128280.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "f416a453d8fad5c260930cbab46c9ed24cebc614cb5e3942a56e0a9641f83595",
+    "char_count": 736,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128262",
+    "filename": "PBLN_000000000128262.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "2c76d696c307a54c68fcb16aef17dbb5f73ce306f9c15251105d1e97adb64ff5",
+    "char_count": 769,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128261",
+    "filename": "PBLN_000000000128261.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "3b4d8a7cf199485db2aa441ee811b658249f7fef01a5eeb973f72458fb35e5e6",
+    "char_count": 861,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128285",
+    "filename": "PBLN_000000000128285.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "ca6c781b1ecb387fd8577fb3a490860090ae747f977d4193d51dfb9b413c7a6b",
+    "char_count": 683,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128229",
+    "filename": "PBLN_000000000128229.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "a9626a74035061e12fda6a72c9c37b572ac07c229220e4ba0dc3c09036ec8f0d",
+    "char_count": 589,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128236",
+    "filename": "PBLN_000000000128236.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "a08475e1993553312928c4bfad4c0d81bdf5ec2a51a757bbf348aa270634d1fd",
+    "char_count": 549,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128237",
+    "filename": "PBLN_000000000128237.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "5fb52099172cd23c258a1184d0f7bd8c40f186b8755240d08be5658bd95aa5e9",
+    "char_count": 750,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128296",
+    "filename": "PBLN_000000000128296.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "1f5ae8d8e0bcc95ba1dc9d68e17f1f65d8555a57f09883c6cf3fe405976dc726",
+    "char_count": 638,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128267",
+    "filename": "PBLN_000000000128267.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "92e5af0f9f3605d34a17ad2031920093147e72e698592fc152afdbf779a9aea5",
+    "char_count": 607,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128189",
+    "filename": "PBLN_000000000128189.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "2b33cb40348e0c78515df4e9eb96c8cf295cec9cda9b7f802f62d7229557e378",
+    "char_count": 464,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128253",
+    "filename": "PBLN_000000000128253.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "974e0ca0dfb6bea0b3392a31d5c90efd3ab69c22d5fd0f1161ec67dfe260b63c",
+    "char_count": 716,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128302",
+    "filename": "PBLN_000000000128302.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "ec6a04ddb23dacbac5bee4049995b0e3886f89f91c8d6d34dc179b5ebfb317f9",
+    "char_count": 558,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128247",
+    "filename": "PBLN_000000000128247.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "ebb1b6c859a4b3215ef0464606fc29b3f0b4c80199aa725d37903c784bd729d8",
+    "char_count": 575,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128287",
+    "filename": "PBLN_000000000128287.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "da1efe1364537cbc0fbf9d309e61c30f06c3219a9ccae09b946f5736afb982b3",
+    "char_count": 547,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128263",
+    "filename": "PBLN_000000000128263.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "f5e62cd386430c3ff71d80a884cc668ab98ffd3676fdf16cb9b3abb60bde5f84",
+    "char_count": 677,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128239",
+    "filename": "PBLN_000000000128239.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "982240020c6605887a66db82bf73e553742664bda2c8ad2e4c3294e818d18703",
+    "char_count": 615,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128227",
+    "filename": "PBLN_000000000128227.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "b78ad3b10a16ad69c2c570c307442da5f89297f21a403f5836fb551b04d6d047",
+    "char_count": 711,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128281",
+    "filename": "PBLN_000000000128281.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "c3322ba776ae3bbcabc721bfd3333abf25a41a959403b9edae4f26e0bece3a45",
+    "char_count": 744,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128235",
+    "filename": "PBLN_000000000128235.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "19a276a93c154994a42960d1e214f04ebedc9fcaedb9da00f18af9168580b502",
+    "char_count": 488,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128278",
+    "filename": "PBLN_000000000128278.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "c1cc14107f7f824d04f6ca509d230613169a309f8eb6e676c22b52b52ddd65ba",
+    "char_count": 515,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128298",
+    "filename": "PBLN_000000000128298.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "d0a5ae62071881c64e57a5f985f4906c670d4c6706322e48dcbea4b1c31a43ee",
+    "char_count": 537,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128297",
+    "filename": "PBLN_000000000128297.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "d029575158f45b9c59b083fb7f9ca8335d933d1f02a1c0f264bda4ceaf33bc23",
+    "char_count": 640,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128228",
+    "filename": "PBLN_000000000128228.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "f99d10a39f8152be60966ca84826f4b04a49cb6b812dc05caea9c4da8bd04a78",
+    "char_count": 597,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128212",
+    "filename": "PBLN_000000000128212.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "bbce4a91e28457f3c99993754c6237e71abc681995d81b380d75702c52db5a85",
+    "char_count": 701,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128284",
+    "filename": "PBLN_000000000128284.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "5e174dd026c535ac7b71663424a31f3efc915f7b75c13d150d4c0072e951f398",
+    "char_count": 649,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128216",
+    "filename": "PBLN_000000000128216.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "818ad34ef374c4b6df6a1dba9f5d9b134632e2c1665c7a3cb1d222ca08620d7d",
+    "char_count": 523,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128257",
+    "filename": "PBLN_000000000128257.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "989760da4175c1575eba8538471b8ddc26abe16909ab2584f05fc739b1b28d14",
+    "char_count": 570,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128204",
+    "filename": "PBLN_000000000128204.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "0945e61798622fca2aa2737eefc6c7582338b8e66308cbb8680408eb375682b2",
+    "char_count": 612,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128283",
+    "filename": "PBLN_000000000128283.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "97250d146149278b0705caabeefa4edbc69cea0c8e822ee0da9aac4288d283ad",
+    "char_count": 546,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128304",
+    "filename": "PBLN_000000000128304.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "1abcf07b2e9d18e892131d66ba7a5473f65d8a4ea9377c8cdc151907b9eca338",
+    "char_count": 770,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128195",
+    "filename": "PBLN_000000000128195.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "d8d51b8ecf4d28ae35f9c40a54753eda10038997dbc4130bdf751c9e8e6950de",
+    "char_count": 788,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128241",
+    "filename": "PBLN_000000000128241.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "4a8c3a69dbd18a7a7049a1dc712092b41f29fac3d9d59e347d612090be9feaac",
+    "char_count": 622,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128201",
+    "filename": "PBLN_000000000128201.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "cba672273bb7837b1ab558dcdb5341429be2bc6f93a64a3d984428901e4804f8",
+    "char_count": 548,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128245",
+    "filename": "PBLN_000000000128245.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "fbb75137d0de611b42bf5f0d148913920870c658cf1d2f12427ea038646872b9",
+    "char_count": 748,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128205",
+    "filename": "PBLN_000000000128205.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "a7a99a5b77e1b948aeda7b2dc91dc90fe89e14e8db2574865e4e919bf6fda493",
+    "char_count": 1075,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128277",
+    "filename": "PBLN_000000000128277.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "ce352b87a9da87fade43b6f596ef0e65e4dc6f1358da001d2f4fb6505a403524",
+    "char_count": 691,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128224",
+    "filename": "PBLN_000000000128224.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "d866fa9a8481be19940188e00cdab1d66ed99372a07a9fc2ee41f6e280cb9efe",
+    "char_count": 722,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128210",
+    "filename": "PBLN_000000000128210.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "9fc7635643cb567b5ef90705ba41460c7b02cd2db86136f8b63a05d340d82c5e",
+    "char_count": 945,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128218",
+    "filename": "PBLN_000000000128218.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "75110ef4ada4d75cb0791c85c09547b65cf53f00441223a1613592e90a8c30b5",
+    "char_count": 704,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128233",
+    "filename": "PBLN_000000000128233.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "7e5a866a627a60fa112a8bb7e38cf1450b7e8cc5b38013e8af59ab4030092f14",
+    "char_count": 712,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128272",
+    "filename": "PBLN_000000000128272.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "f743cb9906d8d7937c06f6bd5ef5893e06a3fc3a1d21f16c4c61a8a08274eabd",
+    "char_count": 465,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128274",
+    "filename": "PBLN_000000000128274.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "a5af8431a33f776b2373fb6476ee909700594c895e4e8cba9cce704cbb8bdd2f",
+    "char_count": 469,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128206",
+    "filename": "PBLN_000000000128206.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "48e81e0898f452681f493a9853a9d5e84dd19f3d99a4d832e191917837f34fb4",
+    "char_count": 588,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128192",
+    "filename": "PBLN_000000000128192.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "04acfabd59d665a717247849f749b27e2ec053341f06cb5efda1d49e0bd9c899",
+    "char_count": 699,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128299",
+    "filename": "PBLN_000000000128299.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "b75eb181da2f96a94847b5f6f783200abffaa033f3bd4f38220d9d7202377726",
+    "char_count": 937,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128244",
+    "filename": "PBLN_000000000128244.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "21426b7bc1c33455cf40c3ccbce4eb53f4687d3e936871835dec07e85019a8ba",
+    "char_count": 766,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128220",
+    "filename": "PBLN_000000000128220.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "78d304bf6c090d5ff708a431896aba4e27fca9208fa0b1ec919684209b2a6b47",
+    "char_count": 662,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128292",
+    "filename": "PBLN_000000000128292.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "19ad8e7cc8416d98a0ee7001ffa25ce8c892f90d23e6caeee82c91b61d290968",
+    "char_count": 878,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128226",
+    "filename": "PBLN_000000000128226.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "dae58d1428d3c2bb799f3caf44750063836c52fda0fe0227afb8feaccc8c2ac7",
+    "char_count": 615,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128208",
+    "filename": "PBLN_000000000128208.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "fbe5a1bb7002a1e024cae7f59031b2a57acf55a1d1234db8e24ecf56ff72a188",
+    "char_count": 566,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128290",
+    "filename": "PBLN_000000000128290.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "9ed9e398015f800ddb5d84229ae313bde4f821a2be40d330fd9f72aecfbe3dd1",
+    "char_count": 603,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128286",
+    "filename": "PBLN_000000000128286.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "f6fdee6b3b0777d7ee7e6a6cbfba9b432f5bf776e6e0231661f728b4a0b1ccf9",
+    "char_count": 543,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128273",
+    "filename": "PBLN_000000000128273.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "4beb63e749041cac0ba57f0d1c0ec3e0bd376c3f7785dbad39da33b88cd89ebb",
+    "char_count": 758,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128270",
+    "filename": "PBLN_000000000128270.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "17693e9d64c4e69ae4268eb54db4f74be18ee6bfb56f472de8d9b2dc4c0387a7",
+    "char_count": 656,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128266",
+    "filename": "PBLN_000000000128266.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "022a4dd0ba822acf68291a0a70f71e32e23dd645c9eb348b09f6bd7a0cf0fe9b",
+    "char_count": 578,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128199",
+    "filename": "PBLN_000000000128199.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "d13b3da838fc1057788a93d70074817db7d7f097fd2af78645f07f99bb122cb1",
+    "char_count": 511,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128301",
+    "filename": "PBLN_000000000128301.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "40cf781b69c3c819947367ac10b7a75a0439ced9361d0c30c8c4c4c872308f2a",
+    "char_count": 619,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128289",
+    "filename": "PBLN_000000000128289.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "21bd6fed60dc0ed1f7bcf6d9ec96edd152ae315ad9e549fbadf5529af3c44794",
+    "char_count": 387,
+    "split": "dev"
+  },
+  {
+    "id": "PBLN_000000000128213",
+    "filename": "PBLN_000000000128213.txt",
+    "title": "행사정보",
+    "category": "품목별 법정의무 인증제도",
+    "source": "bizinfo.go.kr",
+    "content_hash": "80a060c0da807e8fdff9135c61f31f80866e75922e52ca257f4abb6143cd1bef",
+    "char_count": 499,
+    "split": "dev"
+  }
+]

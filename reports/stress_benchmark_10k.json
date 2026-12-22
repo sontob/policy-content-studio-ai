@@ -1,0 +1,155 @@
+{
+  "seed": 42,
+  "warmup_iters": 20,
+  "measure_iters": 200,
+  "dataset": {
+    "policies": 10000,
+    "kg_nodes": 10033,
+    "kg_edges": 36099,
+    "rag_chunks": 50000
+  },
+  "environment": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD"
+  },
+  "sqlite_index_benchmark": {
+    "no_index": {
+      "Q1_composite_meta": {
+        "mean_ms": 1.987,
+        "p50_ms": 1.8634,
+        "p95_ms": 2.893,
+        "p99_ms": 3.2657,
+        "tps": 503.27
+      },
+      "Q2_kg_edge_intersect": {
+        "mean_ms": 12.2803,
+        "p50_ms": 11.6781,
+        "p95_ms": 16.9214,
+        "p99_ms": 20.5434,
+        "tps": 81.43
+      },
+      "Q3_chunk_blob_load": {
+        "mean_ms": 0.4086,
+        "p50_ms": 0.3789,
+        "p95_ms": 0.6123,
+        "p99_ms": 0.6777,
+        "tps": 2447.46
+      },
+      "explain_query_plan": {
+        "Q1_composite_meta": [
+          "SCAN policies"
+        ],
+        "Q2_kg_edge_intersect": [
+          "SCAN e1",
+          "SEARCH e2 USING AUTOMATIC PARTIAL COVERING INDEX (rel_type=? AND dst_id=? AND src_id=?)",
+          "SEARCH e3 USING AUTOMATIC PARTIAL COVERING INDEX (rel_type=? AND dst_id=? AND src_id=?)"
+        ],
+        "Q3_chunk_blob_load": [
+          "SEARCH rag_chunks USING INDEX sqlite_autoindex_rag_chunks_1 (policy_id=?)"
+        ]
+      }
+    },
+    "indexed": {
+      "Q1_composite_meta": {
+        "mean_ms": 0.0519,
+        "p50_ms": 0.0417,
+        "p95_ms": 0.106,
+        "p99_ms": 0.1613,
+        "tps": 19267.45
+      },
+      "Q2_kg_edge_intersect": {
+        "mean_ms": 1.9767,
+        "p50_ms": 1.7044,
+        "p95_ms": 3.435,
+        "p99_ms": 3.9035,
+        "tps": 505.91
+      },
+      "Q3_chunk_blob_load": {
+        "mean_ms": 0.3332,
+        "p50_ms": 0.3086,
+        "p95_ms": 0.5058,
+        "p99_ms": 0.6366,
+        "tps": 3000.87
+      },
+      "explain_query_plan": {
+        "Q1_composite_meta": [
+          "SEARCH policies USING INDEX idx_policies_region_domain_month (primary_region=? AND primary_domain=? AND deadline_month=?)"
+        ],
+        "Q2_kg_edge_intersect": [
+          "SEARCH e1 USING INDEX idx_kg_edges_dst_rel (dst_id=? AND rel_type=?)",
+          "SEARCH e2 USING INDEX idx_kg_edges_src_rel (src_id=? AND rel_type=?)",
+          "SEARCH e3 USING INDEX idx_kg_edges_src_rel (src_id=? AND rel_type=?)"
+        ],
+        "Q3_chunk_blob_load": [
+          "SEARCH rag_chunks USING INDEX idx_rag_chunks_policy (policy_id=?)"
+        ]
+      }
+    },
+    "speedup": {
+      "Q1_composite_meta": {
+        "p95_speedup_x": 27.29,
+        "mean_speedup_x": 38.29
+      },
+      "Q2_kg_edge_intersect": {
+        "p95_speedup_x": 4.93,
+        "mean_speedup_x": 6.21
+      },
+      "Q3_chunk_blob_load": {
+        "p95_speedup_x": 1.21,
+        "mean_speedup_x": 1.23
+      }
+    }
+  },
+  "vector_vs_kg_benchmark": {
+    "vector_only_full_scan": {
+      "mean_ms": 2.9854,
+      "p50_ms": 2.9618,
+      "p95_ms": 3.389,
+      "p99_ms": 3.7559,
+      "tps": 334.96,
+      "avg_candidate_chunks": 50000.0,
+      "selectivity_pct": 100.0,
+      "resident_matrix_mb": 97.66
+    },
+    "kg_sql_inmem_3cond": {
+      "mean_ms": 0.0573,
+      "p50_ms": 0.0475,
+      "p95_ms": 0.1187,
+      "p99_ms": 0.1523,
+      "tps": 17463.74,
+      "avg_candidate_chunks": 31.2,
+      "selectivity_pct": 0.06
+    },
+    "kg_sql_inmem_2cond": {
+      "mean_ms": 0.337,
+      "p50_ms": 0.2471,
+      "p95_ms": 1.0952,
+      "p99_ms": 1.26,
+      "tps": 2967.28,
+      "avg_candidate_chunks": 364.6,
+      "selectivity_pct": 0.73
+    },
+    "kg_sql_inmem_1cond": {
+      "mean_ms": 3.3436,
+      "p50_ms": 2.7206,
+      "p95_ms": 8.5145,
+      "p99_ms": 9.4764,
+      "tps": 299.08,
+      "avg_candidate_chunks": 3000.3,
+      "selectivity_pct": 6.0
+    },
+    "kg_sql_ondemand_3cond": {
+      "mean_ms": 0.8296,
+      "p50_ms": 0.6342,
+      "p95_ms": 2.3671,
+      "p99_ms": 3.0188,
+      "tps": 1205.36,
+      "avg_candidate_chunks": 31.2,
+      "selectivity_pct": 0.06,
+      "tracemalloc_peak_mb": 0.72
+    }
+  }
+}

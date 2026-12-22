@@ -1,0 +1,153 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  PolicyContentStudio Cloud Pipeline - Enterprise Serverless AI/Data Backend
+  (API Gateway + Lambda + SQS/DLQ + S3 + Amazon Bedrock + Secrets Manager + CloudWatch)
+
+Parameters:
+  EnvironmentName:
+    Type: String
+    Default: dev
+  BedrockModelId:
+    Type: String
+    Default: au.anthropic.claude-haiku-4-5-20251001-v1:0
+  BedrockEscalationModelId:
+    Type: String
+    Default: au.anthropic.claude-sonnet-4-6
+
+Globals:
+  Function:
+    Runtime: python3.13
+    Timeout: 60
+    MemorySize: 512
+    Environment:
+      Variables:
+        ENVIRONMENT: !Ref EnvironmentName
+        NOTICE_BUCKET: !Ref PolicyNoticeBucket
+        BEDROCK_MODEL_ID: !Ref BedrockModelId
+        BEDROCK_ESCALATION_MODEL_ID: !Ref BedrockEscalationModelId
+        EXTERNAL_SECRET_ARN: !Ref ExternalApiSecrets
+
+Resources:
+  PolicyNoticeBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  AnalysisDeadLetterQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      MessageRetentionPeriod: 1209600
+
+  AnalysisQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      VisibilityTimeout: 180
+      RedrivePolicy:
+        deadLetterTargetArn: !GetAtt AnalysisDeadLetterQueue.Arn
+        maxReceiveCount: 3
+
+  ExternalApiSecrets:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: !Sub "policy-studio/${EnvironmentName}/external-api-keys"
+      Description: "API keys for external media services (Gemini, fal.ai, ElevenLabs)"
+
+  IngestFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .build/package
+      Handler: aws.handlers.ingest_handler
+      Environment:
+        Variables:
+          ANALYSIS_QUEUE_URL: !Ref AnalysisQueue
+      Policies:
+        - S3WritePolicy:
+            BucketName: !Ref PolicyNoticeBucket
+        - SQSSendMessagePolicy:
+            QueueName: !GetAtt AnalysisQueue.QueueName
+      Events:
+        AnalyzeApi:
+          Type: HttpApi
+          Properties:
+            Path: /analyze
+            Method: POST
+
+  WorkerFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .build/package
+      Handler: aws.handlers.worker_handler
+      Policies:
+        - S3CrudPolicy:
+            BucketName: !Ref PolicyNoticeBucket
+        - AWSSecretsManagerGetSecretValuePolicy:
+            SecretArn: !Ref ExternalApiSecrets
+        - Statement:
+            - Effect: Allow
+              Action:
+                - bedrock:InvokeModel
+              Resource:
+                - !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${BedrockModelId}"
+                - !Sub "arn:aws:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${BedrockEscalationModelId}"
+      Events:
+        QueueTrigger:
+          Type: SQS
+          Properties:
+            Queue: !GetAtt AnalysisQueue.Arn
+            BatchSize: 1
+
+  ResultFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .build/package
+      Handler: aws.handlers.result_handler
+      Policies:
+        - S3ReadPolicy:
+            BucketName: !Ref PolicyNoticeBucket
+      Events:
+        ResultApi:
+          Type: HttpApi
+          Properties:
+            Path: /results/{job_id}
+            Method: GET
+
+  WorkerErrorAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: "Alert when PolicyContentStudio WorkerFunction fails"
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Dimensions:
+        - Name: FunctionName
+          Value: !Ref WorkerFunction
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+
+Outputs:
+  ApiEndpoint:
+    Description: "HTTP API endpoint for POST /analyze"
+    Value: !Sub "https://${ServerlessHttpApi}.execute-api.${AWS::Region}.amazonaws.com/analyze"
+  ResultEndpoint:
+    Description: "HTTP API endpoint for GET /results/{job_id}"
+    Value: !Sub "https://${ServerlessHttpApi}.execute-api.${AWS::Region}.amazonaws.com/results/{job_id}"
+  NoticeBucketName:
+    Description: "Private S3 bucket for notices and verified results"
+    Value: !Ref PolicyNoticeBucket
+  AnalysisQueueUrl:
+    Description: "SQS queue URL for async policy analysis"
+    Value: !Ref AnalysisQueue
+  SecretArn:
+    Description: "Secrets Manager ARN for external API keys"
+    Value: !Ref ExternalApiSecrets

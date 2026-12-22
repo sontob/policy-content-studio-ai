@@ -1,0 +1,10 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "policy-studio-cloud-eval"
+resolve_s3 = true
+s3_prefix = "policy-studio-cloud-eval"
+region = "ap-southeast-2"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "EnvironmentName=dev"

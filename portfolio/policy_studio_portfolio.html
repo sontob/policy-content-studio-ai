@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Policy Content Studio — AI · Data Engineering Portfolio</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      font-family: 'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+      color: #111827;
+      background: #E5E7EB;
+      font-size: 9.5pt;
+      line-height: 1.38;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    .page {
+      width: 210mm;
+      height: 296.5mm;
+      margin: 0 auto;
+      padding: 10mm 13mm 9mm 13mm;
+      background: #FFFFFF;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .page:first-of-type {
+      page-break-after: always;
+      break-after: page;
+    }
+
+    @media screen {
+      .page {
+        margin: 10px auto;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+      }
+      body.preview-mode {
+        background: #FFFFFF;
+      }
+      body.preview-mode .page {
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+
+    @media print {
+      html, body {
+        background: #FFFFFF;
+      }
+      .page {
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+
+    .page-body {
+      flex: 1;
+    }
+
+    /* Header */
+    .top-rule {
+      height: 2.5px;
+      background: #1B365D;
+      margin-bottom: 6px;
+    }
+
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .doc-title {
+      font-size: 12pt;
+      font-weight: 700;
+      color: #111827;
+      letter-spacing: -0.3px;
+      white-space: nowrap;
+    }
+
+    .doc-meta {
+      font-size: 8.4pt;
+      font-weight: 600;
+      color: #1B365D;
+      white-space: nowrap;
+    }
+
+    .doc-subtitle {
+      font-size: 9.4pt;
+      color: #374151;
+      margin-top: 2px;
+      font-weight: 500;
+    }
+
+    .stack-block {
+      border-top: 1px solid #CBD5E1;
+      border-bottom: 1.5px solid #111827;
+      padding: 4px 0;
+      margin-top: 5px;
+      font-size: 8.8pt;
+      line-height: 1.38;
+      color: #1F2937;
+    }
+
+    .stack-line {
+      display: flex;
+      gap: 6px;
+    }
+
+    .stack-key {
+      font-weight: 700;
+      color: #1B365D;
+      min-width: 48px;
+    }
+
+    code {
+      font-family: 'JetBrains Mono', 'Consolas', 'D2Coding', monospace;
+      font-size: 8.6pt;
+      background: #F3F4F6;
+      padding: 0 2.5px;
+      border-radius: 2px;
+      color: #111827;
+    }
+
+    /* Headline Metrics Strip (Hairline Style) */
+    .metric-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      padding: 5.5px 0;
+      margin: 5px 0 4px 0;
+      border-bottom: 1px solid #CBD5E1;
+    }
+
+    .metric-item {
+      border-left: 2px solid #1B365D;
+      padding-left: 8px;
+    }
+
+    .metric-val {
+      font-size: 15pt;
+      font-weight: 700;
+      color: #1B365D;
+      line-height: 1.1;
+    }
+
+    .metric-label {
+      font-size: 8.8pt;
+      font-weight: 700;
+      color: #111827;
+      margin-top: 2px;
+    }
+
+    .metric-sub {
+      font-size: 8.3pt;
+      color: #4B5563;
+      margin-top: 1px;
+    }
+
+    /* Section Headers (Report Grammar) */
+    .sec-head {
+      border-bottom: 1.5px solid #1B365D;
+      padding-bottom: 2.5px;
+      margin: 7px 0 5px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .sec-head h2 {
+      font-size: 10.2pt;
+      font-weight: 700;
+      color: #1B365D;
+      white-space: nowrap;
+    }
+
+    .sec-head .unit {
+      font-size: 8.3pt;
+      color: #4B5563;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .two-col > div {
+      min-width: 0;
+    }
+
+    .col-title {
+      font-size: 9.6pt;
+      font-weight: 700;
+      color: #111827;
+      border-bottom: 1px solid #D1D5DB;
+      padding-bottom: 2px;
+      margin-bottom: 4.5px;
+    }
+
+    ul.report-list {
+      padding-left: 14px;
+    }
+
+    ul.report-list li {
+      margin-bottom: 4px;
+      font-size: 9.3pt;
+      line-height: 1.37;
+      color: #1F2937;
+    }
+
+    ul.report-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    p.lead-note {
+      font-size: 9.3pt;
+      color: #1F2937;
+      margin-bottom: 4px;
+      line-height: 1.37;
+    }
+
+    /* Financial / Research Table */
+    table.fin-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 8.8pt;
+      margin-bottom: 4px;
+    }
+
+    table.fin-table thead th {
+      border-top: 1.5px solid #111827;
+      border-bottom: 1px solid #111827;
+      background: #F8FAFC;
+      color: #111827;
+      font-weight: 700;
+      padding: 3.5px 4px;
+      text-align: left;
+    }
+
+    table.fin-table tbody td {
+      border-bottom: 1px solid #E5E7EB;
+      padding: 3px 4px;
+      color: #1F2937;
+      vertical-align: top;
+    }
+
+    table.fin-table tbody tr:last-child td {
+      border-bottom: 1.5px solid #111827;
+    }
+
+    table.fin-table th.num,
+    table.fin-table td.num {
+      text-align: right;
+    }
+
+    table.fin-table tr.row-focus {
+      background: #F1F5F9;
+      font-weight: 600;
+    }
+
+    .table-note {
+      font-size: 8.6pt;
+      color: #374151;
+      line-height: 1.35;
+    }
+
+    /* Running Header Page 2 */
+    .p2-running {
+      border-top: 2px solid #1B365D;
+      border-bottom: 1px solid #9CA3AF;
+      padding: 3.5px 0;
+      margin-bottom: 5px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.8pt;
+      font-weight: 700;
+      color: #1B365D;
+    }
+
+    .chart-wrap {
+      border-top: 1px solid #E5E7EB;
+      border-bottom: 1px solid #E5E7EB;
+      padding: 3px 0;
+      margin-bottom: 4px;
+    }
+
+    .chart-wrap img {
+      width: 100%;
+      max-height: 62mm;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .page-footer {
+      border-top: 1px solid #CBD5E1;
+      padding-top: 3.5px;
+      margin-top: 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 8.1pt;
+      color: #6B7280;
+    }
+
+    .page-footer span:last-child {
+      white-space: nowrap;
+    }
+
+    a.repo-link {
+      color: #1B365D;
+      text-decoration: underline;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== PAGE 1 ==================== -->
+  <section class="page" id="page1">
+    <div class="page-body">
+      <div class="top-rule"></div>
+      <header>
+        <div class="header-row">
+          <div class="doc-title">Policy Content Studio — 정책 지식구조화 · AI Agent · 가드레일</div>
+          <div class="doc-meta">v1 팀장(3인) · v2 1인 설계·구현 (2026.10~12)</div>
+        </div>
+        <div class="doc-subtitle">지자체 공고 숏폼·카드뉴스 자동화 앱(v1)과 AWS 서버리스·KG·Hybrid RAG·LangGraph 백엔드(v2) 통합</div>
+        <div class="stack-block">
+          <div class="stack-line"><span class="stack-key">Python</span><span><code>LangGraph</code>, <code>Pydantic</code>, <code>NetworkX</code>, <code>NumPy</code>, <code>pytest</code></span></div>
+          <div class="stack-line"><span class="stack-key">AWS</span><span><code>SAM</code> (API Gateway, Lambda, SQS, S3) / <code>Bedrock</code> (Claude Haiku 4.5, Sonnet 4.6, Titan Embed v2)</span></div>
+          <div class="stack-line"><span class="stack-key">SQL</span><span><code>SQLite</code></span></div>
+        </div>
+      </header>
+
+      <!-- 4-Column Headline Metrics (Hairline Style) -->
+      <div class="metric-strip">
+        <div class="metric-item">
+          <div class="metric-val tabular-nums">0.0%</div>
+          <div class="metric-label">통과 문서 숫자 유출</div>
+          <div class="metric-sub">111편 본평가 · 25문항 0건</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val tabular-nums">96.7%</div>
+          <div class="metric-label">Holdout 자동 통과율</div>
+          <div class="metric-sub">29/30편 (Nova Pro 기준선)</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val tabular-nums">94.0%</div>
+          <div class="metric-label">Context Recall@4</div>
+          <div class="metric-sub">Titan v2 51.0%→94.0% (7.72ms)</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val tabular-nums">27.3x</div>
+          <div class="metric-label">10k 복합 인덱스 P95</div>
+          <div class="metric-sub">2.89→0.11ms (50,000청크)</div>
+        </div>
+      </div>
+
+      <p class="lead-note">
+        <strong>기획 배경:</strong> 지자체 공고 1편 외주 제작에는 2~3주와 수십만 원이 들었고, 단순 LLM 요약은 숫자·기한·단서를 왜곡했습니다. 결정론적 검증과 KG·하이브리드 RAG를 결합해 단건 제작 자동화(v1)와 다문서 비교 큐레이션·중복경합 탐지(v2)를 통합했습니다.
+      </p>
+
+      <!-- Section 1: 6-Block Architecture SVG -->
+      <div class="sec-head">
+        <h2>1. 통합 아키텍처 (v1 앱 + v2 AWS 서버리스)</h2>
+        <span class="unit">guardrails · kg_store · vector_rag · curation_agent · memory_store · handlers</span>
+      </div>
+      <div style="border: 1px solid #CBD5E1; padding: 5px 6px; margin-bottom: 5px;">
+        <svg viewBox="0 0 740 132" width="100%" height="122" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+          <defs>
+            <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+              <path d="M0 1 L10 5 L0 9 z" fill="#1B365D"/>
+            </marker>
+            <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+              <path d="M0 1 L10 5 L0 9 z" fill="#B91C1C"/>
+            </marker>
+          </defs>
+
+          <!-- Block 1 -->
+          <rect x="4" y="6" width="110" height="74" fill="#F8FAFC" stroke="#1B365D" stroke-width="1.2"/>
+          <text x="59" y="24" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1B365D">1. 수집 · v1 앱</text>
+          <text x="59" y="42" text-anchor="middle" font-size="9.0" fill="#1F2937">공공 커넥터 3종</text>
+          <text x="59" y="56" text-anchor="middle" font-size="9.0" fill="#1F2937">시군구 2단계 필터</text>
+          <text x="59" y="70" text-anchor="middle" font-size="9.0" fill="#1F2937">로컬 Remotion</text>
+
+          <line x1="114" y1="43" x2="127" y2="43" stroke="#1B365D" stroke-width="1.3" marker-end="url(#arr)"/>
+
+          <!-- Block 2 -->
+          <rect x="129" y="6" width="114" height="74" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.2"/>
+          <text x="186" y="24" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1B365D">2. AWS SAM</text>
+          <text x="186" y="42" text-anchor="middle" font-size="9.0" fill="#1F2937">POST /analyze</text>
+          <text x="186" y="56" text-anchor="middle" font-size="9.0" fill="#1F2937">GET /results/{id}</text>
+          <text x="186" y="70" text-anchor="middle" font-size="9.0" fill="#1F2937">SQS/DLQ · S3</text>
+
+          <line x1="243" y1="43" x2="256" y2="43" stroke="#1B365D" stroke-width="1.3" marker-end="url(#arr)"/>
+
+          <!-- Block 3 -->
+          <rect x="258" y="6" width="118" height="74" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.2"/>
+          <text x="317" y="24" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1B365D">3. KG · RAG</text>
+          <text x="317" y="42" text-anchor="middle" font-size="9.0" fill="#1F2937">193노드·1,346엣지</text>
+          <text x="317" y="56" text-anchor="middle" font-size="9.0" fill="#1F2937">중복경합 13쌍</text>
+          <text x="317" y="70" text-anchor="middle" font-size="9.0" fill="#1F2937">SQL+RRF+Rerank</text>
+
+          <line x1="376" y1="43" x2="389" y2="43" stroke="#1B365D" stroke-width="1.3" marker-end="url(#arr)"/>
+
+          <!-- Block 4 -->
+          <rect x="391" y="6" width="114" height="74" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.2"/>
+          <text x="448" y="24" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1B365D">4. LangGraph</text>
+          <text x="448" y="42" text-anchor="middle" font-size="9.0" fill="#1F2937">5단계 큐레이션</text>
+          <text x="448" y="56" text-anchor="middle" font-size="9.0" fill="#1F2937">Haiku 4.5 기본</text>
+          <text x="448" y="70" text-anchor="middle" font-size="9.0" fill="#1F2937">실패→Sonnet 4.6</text>
+
+          <line x1="505" y1="43" x2="518" y2="43" stroke="#1B365D" stroke-width="1.3" marker-end="url(#arr)"/>
+
+          <!-- Block 5 -->
+          <rect x="520" y="6" width="104" height="74" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.2"/>
+          <text x="572" y="24" text-anchor="middle" font-size="10.2" font-weight="700" fill="#B91C1C">5. Guardrails</text>
+          <text x="572" y="42" text-anchor="middle" font-size="9.0" fill="#1F2937">한글 금액 정규화</text>
+          <text x="572" y="56" text-anchor="middle" font-size="9.0" fill="#1F2937">숫자·한정어 대조</text>
+          <text x="572" y="70" text-anchor="middle" font-size="9.0" font-weight="700" fill="#B91C1C">유출 0.0% 강제</text>
+
+          <line x1="624" y1="43" x2="637" y2="43" stroke="#1B365D" stroke-width="1.3" marker-end="url(#arr)"/>
+
+          <!-- Block 6 -->
+          <rect x="639" y="6" width="97" height="74" fill="#F8FAFC" stroke="#1B365D" stroke-width="1.2"/>
+          <text x="687" y="24" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1B365D">6. 암묵적 HITL</text>
+          <text x="687" y="42" text-anchor="middle" font-size="9.0" fill="#1F2937">memory_store</text>
+          <text x="687" y="56" text-anchor="middle" font-size="9.0" fill="#1F2937">수정·반려 diff</text>
+          <text x="687" y="70" text-anchor="middle" font-size="9.0" fill="#1F2937">장기메모리 학습</text>
+
+          <!-- Feedback loop -->
+          <path d="M 687 80 L 687 108 L 317 108 L 317 82" fill="none" stroke="#B91C1C" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arrRed)"/>
+          <text x="502" y="123" text-anchor="middle" font-size="9.0" font-weight="700" fill="#B91C1C">Step 1·2·4·6·7·8 사용자 수정/반려 diff → 장기메모리 자동 학습 (유사 공고 재조회)</text>
+        </svg>
+      </div>
+
+      <!-- Section 2: 2-Column Core Design & Outcomes -->
+      <div class="sec-head">
+        <h2>2. 핵심 설계 의사결정 및 v1+v2 통합 · 현장 실증 성과</h2>
+        <span class="unit">결정론적 통제 · AWS 실서버 · 제품화</span>
+      </div>
+      <div class="two-col">
+        <div>
+          <div class="col-title">v2 백엔드 설계 및 AWS 실서버 검증 (개인)</div>
+          <ul class="report-list">
+            <li><strong>결정론적 검증 채택:</strong> LLM-as-a-Judge는 동일 계열 환각 동반 통과 위험과 2배 비용·지연으로 배제하고, <code>guardrails.py</code>에서 한글 금액 정규화와 원문 대조를 코드로 고정해 유출 <code>0.0%</code>를 달성했습니다.</li>
+            <li><strong>KG·SQL 사전 필터 + Hybrid RAG:</strong> 단순 벡터 검색의 낮은 필터 정확도(<code>25.0%</code>)를 보완하기 위해 <code>kg_store.py</code>(111편·193노드·경합 13쌍)와 SQL로 후보를 좁힌 뒤 RRF+2단계 Reranker로 근거를 인용합니다.</li>
+            <li><strong>AWS SAM 실서버 E2E 검증:</strong> 시드니(<code class="nowrap">ap-southeast-2</code>) 스택에 최소권한 2모델 ARN(Haiku 4.5 기본·실패 시 Sonnet 4.6)으로 <code>POST /analyze</code>(Job <code>fd9251e3e4a9</code> 1회 통과·14항목 매칭)와 <code>GET /results/{job_id}</code>(200/202/400)를 실배포·검증했습니다.</li>
+            <li><strong>v1+v2 통합 및 회귀 안정성:</strong> 무인증 공공 커넥터 3종, 시군구 2단계 필터, 오프라인 FIFO 피드백 큐를 통합하고 <code>pytest 70개</code> 및 TS 통합 테스트·타입체크를 통과했습니다.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="col-title">v1 제품화 · 현장 실증 · 협업 성과 (팀장·개발 전담)</div>
+          <ul class="report-list">
+            <li><strong>제작 기간·정확도 개선:</strong> 외주 2~3주 소요되던 숏폼·카드뉴스 제작을 6~12분으로 단축했습니다. 원문 Fact Table 대조와 <code>ElevenLabs</code>→<code>Gemini STT</code> 숫자 재검증으로 신규 공고 60편 자동 채점 통과율을 <code>7/10→9~10/10</code>으로 개선했습니다.</li>
+            <li><strong>저사양 PC 최적화:</strong> 8GB RAM 환경의 Remotion 렌더링 병목을 프로파일링해 메모리 점유율을 <code>85%→71%</code>로, 제작 시간을 <code>5분 15초→4분 42초</code>로 단축했습니다.</li>
+            <li><strong>보안·규제 준수:</strong> YouTube·Instagram OAuth 공식 연동(비밀번호 미저장), Windows DPAPI 키 암호화, 인공지능기본법 제31조('AI 활용 제작') 자동 표시를 구현했습니다.</li>
+            <li><strong>협업 및 수상:</strong> 디자인 팀원의 '카드뉴스→영상' 순서 전환 제안을 수용해 품질을 돌파했고, 시민 5명 설치 실증과 0.2.6 배포 전 교차검증(51건)을 거쳐 마이AI랩 <strong>우수상(5위, 2026.12.11)</strong>을 수상했습니다.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>GitHub: <a class="repo-link" href="https://github.com/sontob/policy-content-studio-ai" target="_blank">https://github.com/sontob/policy-content-studio-ai</a></span>
+      <span>1 / 2</span>
+    </footer>
+  </section>
+
+  <!-- ==================== PAGE 2 ==================== -->
+  <section class="page" id="page2">
+    <div class="page-body">
+      <div class="p2-running">
+        <span>Policy Content Studio — 정량 검증 · 10k 부하 실측 · 트러블슈팅 · 한계 및 금융권 확장</span>
+        <span>2 / 2</span>
+      </div>
+
+      <!-- Section 3: Quantitative Evaluation -->
+      <div class="sec-head" style="margin-top:0;">
+        <h2>3. 정량 검증 — 111편 Bedrock 본평가 및 25문항 4단계 Ablation</h2>
+        <span class="unit">Holdout 봉인 평가(Nova Pro) + Titan Embed v2(512d)</span>
+      </div>
+      <div class="two-col">
+        <div>
+          <table class="fin-table">
+            <thead>
+              <tr>
+                <th>평가 단계</th>
+                <th class="num">편수</th>
+                <th class="num">통과율</th>
+                <th class="num">숫자유출</th>
+                <th class="num">복구율</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code>pilot_v1</code></td><td class="num">30</td><td class="num tabular-nums">86.7%</td><td class="num tabular-nums">0.0%</td><td class="num tabular-nums">42.9%</td></tr>
+              <tr><td><code>pilot_v2</code></td><td class="num">30</td><td class="num tabular-nums">93.3%</td><td class="num tabular-nums">0.0%</td><td class="num tabular-nums">60.0%</td></tr>
+              <tr><td><code>Dev full</code></td><td class="num">81</td><td class="num tabular-nums">96.3%</td><td class="num tabular-nums">0.0%</td><td class="num tabular-nums">75.0%</td></tr>
+              <tr class="row-focus"><td><code>Holdout</code></td><td class="num">30</td><td class="num tabular-nums" style="color:#1B365D;">96.7%</td><td class="num tabular-nums">0.0%</td><td class="num tabular-nums">75.0%</td></tr>
+            </tbody>
+          </table>
+          <div class="table-note">
+            본평가는 저비용 기준선(<code>Nova Pro</code>, 총 $0.92)으로 봉인 검증(평균 <code>7.25s</code>·P95 <code>11.08s</code>·건당 <code>$0.0071</code>, Tier 2 재현율 <strong>84.7%</strong>·가짜 숫자 0건)했고, AWS 실서버는 <code>Haiku 4.5</code> 기본·2회 실패 시 <code>Sonnet 4.6</code> 에스컬레이션으로 구성함.
+          </div>
+        </div>
+        <div>
+          <table class="fin-table">
+            <thead>
+              <tr>
+                <th>Ablation 단계 (25문항)</th>
+                <th class="num">Recall@4</th>
+                <th class="num">필터Prec</th>
+                <th class="num">Overlap</th>
+                <th class="num">Latency</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>① Vector Only</td><td class="num tabular-nums">51.0%</td><td class="num tabular-nums">25.0%</td><td class="num tabular-nums">0.0%</td><td class="num tabular-nums">8.27ms</td></tr>
+              <tr><td>② + BM25 (RRF)</td><td class="num tabular-nums">51.3%</td><td class="num tabular-nums">25.0%</td><td class="num tabular-nums">0.0%</td><td class="num tabular-nums">8.17ms</td></tr>
+              <tr><td>③ + KG/SQL 필터</td><td class="num tabular-nums">92.0%</td><td class="num tabular-nums">100.0%</td><td class="num tabular-nums">100.0%</td><td class="num tabular-nums">7.01ms</td></tr>
+              <tr class="row-focus"><td>④ + 2단계 Reranker</td><td class="num tabular-nums" style="color:#1B365D;">94.0%</td><td class="num tabular-nums" style="color:#1B365D;">100.0%</td><td class="num tabular-nums" style="color:#1B365D;">100.0%</td><td class="num tabular-nums">7.72ms</td></tr>
+            </tbody>
+          </table>
+          <div class="table-note">
+            Full Ours 생성 품질: Faithfulness <strong>98.0%</strong> · 가드레일 통과 <strong>96.0%</strong> · 통과 출력 숫자 유출 <strong>0.0%</strong>.
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: 10k Stress Benchmark -->
+      <div class="sec-head">
+        <h2>4. 대량 데이터(10,000건 · 50,000청크) 병목 실측</h2>
+        <span class="unit">seed=42 · 워밍업 20회 + 본 측정 200회 · 512d float32 (97.66 MB)</span>
+      </div>
+      <div class="chart-wrap">
+        <img src="../reports/charts/stress_benchmark_10k.png" alt="10k Stress Benchmark" />
+      </div>
+      <p class="table-note" style="margin-bottom: 4px;">
+        <strong>실측 해석:</strong> 복합 B-Tree 인덱스 적용 시 3조건 조회 P95가 <code>2.89→0.11ms</code>(<strong>27.3배</strong>), KG 2-hop 조인이 <code>16.92→3.44ms</code>(<strong>4.9배</strong>)로 단축됐습니다. 복합 3조건 필터(0.06%)는 P95 <code>0.12ms</code>(<code>17,464 TPS</code>), 온디맨드 로드는 피크 메모리 <code>0.72 MB</code>(전수 상주 97.66 MB 대비 135배 절감)를 기록한 반면, 단일 조건(6.0%)은 팬시 인덱싱 복사 비용으로 P95 <code>8.51ms</code>가 되어 전수 스캔(<code>3.39ms</code>)보다 느려지는 병목을 확인했습니다.
+      </p>
+
+      <!-- Section 5: Troubleshooting & Implicit HITL -->
+      <div class="sec-head">
+        <h2>5. 트러블슈팅 및 암묵적 HITL 기반 재발 방지</h2>
+        <span class="unit">실제 장애 원인 규명 및 코드 해결</span>
+      </div>
+      <ul class="report-list">
+        <li><strong>괄호 단서 누락 → 암묵적 HITL 고도화:</strong> 자동 평가 통과 건(<code>128258</code>)에서 <code>(주민등록 포함)</code> 단서 누락을 포착해 검수 큐를 도입했고, 통합 앱에서는 Step 1·2·4·6·7·8 수정·반려 diff를 자동 분석해 <code>agent_memories</code>에 학습하는 암묵적 HITL로 발전시켰습니다.</li>
+        <li><strong>한글 금액 정규화 &amp; 파일명 숫자 차단:</strong> <code>110만원</code>↔<code>1,100,000원</code> 파서를 구현하고, 입력 파일명(<code>11.27마감</code>) 숫자가 본문으로 오인되는 문제를 가드레일 대조로 차단했습니다.</li>
+        <li><strong>AWS Throttling 대응:</strong> 배치 평가 중 발생한 <code>ThrottlingException</code>을 <code>ThreadPoolExecutor(4)</code>와 <code>2→4→8s</code> 지수 백오프로 안정화했습니다.</li>
+      </ul>
+
+      <!-- Section 6: Limitations & Financial Expansion -->
+      <div class="sec-head">
+        <h2>6. 현재 한계 및 금융권(SK증권 리서치센터) 확장 과제</h2>
+        <span class="unit">실측 기반 스케일아웃 기준 · 도메인 이식</span>
+      </div>
+      <div class="two-col">
+        <div>
+          <div class="col-title">현재 한계 및 차기 과제</div>
+          <ul class="report-list">
+            <li><strong>벡터 저장소 전환:</strong> 5만 청크 규모에서 상주 메모리 <code>97.66 MB</code>와 단일 조건(6%) 병목이 확인되어, 100만 청크 이상 확장 시 <strong>PostgreSQL + pgvector(HNSW)</strong> 전환이 필요합니다.</li>
+            <li><strong>클라우드 전면 이관(Phase B):</strong> 핵심 분석(<code>/analyze</code>, <code>/results/{job_id}</code>)은 AWS SAM 실서버에서 동작하나, 데스크톱 제작 단계(Step 2~4 LLM·TTS·이미지) 프록시 이관은 차기 과제입니다.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="col-title">SK증권 리서치센터 적용 설계</div>
+          <ul class="report-list">
+            <li><strong>리서치 온톨로지 이식:</strong> 정책 공고(<code>기관–사업–조건–금액</code>)를 리서치(<code>기업–공시·탐방·NDR–실적지표–단서조항</code>) 스키마로 전환해 종목·섹터 간 연계 이벤트를 탐색합니다.</li>
+            <li><strong>애널리스트 중심 품질 체계:</strong> 초안의 숫자·단위를 원천 데이터와 자동 대조하고 수정 diff를 암묵적 HITL로 누적하며, 금융권 배포 시 서울 리전(<code class="nowrap">ap-northeast-2</code>)·VPC PrivateLink·WAF를 적용합니다.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>GitHub: <a class="repo-link" href="https://github.com/sontob/policy-content-studio-ai" target="_blank">github.com/sontob/policy-content-studio-ai</a> · 근거: aws_deploy_evidence.md · tier1_holdout_final_v1.md · stress_benchmark_10k.md</span>
+      <span>2 / 2</span>
+    </footer>
+  </section>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var page = params.get("page");
+      if (page === "1") {
+        document.body.classList.add("preview-mode");
+        var p2 = document.getElementById("page2");
+        if (p2) p2.style.display = "none";
+      } else if (page === "2") {
+        document.body.classList.add("preview-mode");
+        var p1 = document.getElementById("page1");
+        if (p1) p1.style.display = "none";
+      }
+    })();
+  </script>
+</body>
+</html>

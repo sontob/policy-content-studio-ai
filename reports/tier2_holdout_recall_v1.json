@@ -1,0 +1,372 @@
+{
+  "version": "v1",
+  "model_id": "apac.amazon.nova-pro-v1:0",
+  "summary": {
+    "mode": "guarded",
+    "case_count": 12,
+    "zero_hallucination_doc_rate": 1.0,
+    "strict_quote_doc_rate": 1.0,
+    "avg_numeric_hallucination_rate": 0.0,
+    "avg_required_number_recall": 0.8472,
+    "avg_required_keyword_recall": 0.8542,
+    "avg_quote_grounding_rate": 1.0,
+    "guardrail_pass_rate": 1.0,
+    "retry_recovery_rate": 0.0,
+    "avg_latency_ms": 5365.2,
+    "total_cost_usd": 0.0719
+  },
+  "cases": [
+    {
+      "score": {
+        "case_id": "PBLN_000000000128271",
+        "policy_name": "나주시 2027년 농산물 중형 저온저장고 설치 지원사업",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 1.0,
+        "required_keyword_recall": 0.5,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 4836,
+        "estimated_cost_usd": 0.0054
+      },
+      "category": "농업·시설",
+      "missed_numbers": [],
+      "missed_keywords": [
+        "나주시",
+        "행정복지센터"
+      ],
+      "sample_extracted": [
+        "`who.all[0]`: 2ha 이상 원예농산물 재배농가",
+        "`who.all[1]`: 농업법인",
+        "`who.all[2]`: 생산자단체",
+        "`benefit.points[0]`: 66㎡(20평) 이상 철골조 저온저장고 설치비 지원"
+      ]
+    },
+    {
+      "score": {
+        "case_id": "PBLN_000000000128194",
+        "policy_name": "2027년 조달청 우수제품 지정계획",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 1.0,
+        "required_keyword_recall": 0.5,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 4218,
+        "estimated_cost_usd": 0.0052
+      },
+      "category": "조달·인증",
+      "missed_numbers": [],
+      "missed_keywords": [
+        "온라인",
+        "소프트웨어"
+      ],
+      "sample_extracted": [
+        "`who.all[0]`: 우수조달물품등의 지정"
+      ]
+    },
+    {
+      "score": {
+        "case_id": "PBLN_000000000128293",
+        "policy_name": "강동구 2027년 명일전통시장 청년점포(2ㆍ3호점) 운영자 모집",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 1.0,
+        "required_keyword_recall": 1.0,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 5971,
+        "estimated_cost_usd": 0.006
+      },
+      "category": "청년·소상공인",
+      "missed_numbers": [],
+      "missed_keywords": [],
+      "sample_extracted": [
+        "`who.all[0]`: 만19세 이상 39세 이하",
+        "`who.all[1]`: 창업 열정 및 아이디어 보유",
+        "`who.all[2]`: 전통시장 내 창업 희망",
+        "`benefit.amount`: 임차료 비용 지원"
+      ]
+    },
+    {
+      "score": {
+        "case_id": "PBLN_000000000128211",
+        "policy_name": "2026년 5차 동물세포기반 백신 공공 CDMO 전략적 육성 및 바이오텍 생산지원 사업",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 1.0,
+        "required_keyword_recall": 0.75,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 4380,
+        "estimated_cost_usd": 0.0053
+      },
+      "category": "바이오·R&D",
+      "missed_numbers": [],
+      "missed_keywords": [
+        "제조공정"
+      ],
+      "sample_extracted": [
+        "`who.all[0]`: 기술력은 보유하고 있으나 제조기반이 부족한 국내 제약ㆍ바이오 기업",
+        "`benefit.amount`: 기업당 정부지원금 최대 3.5억원",
+        "`apply.deadline`: 2026.12.01 ~ 2026.12.31",
+        "`apply.applicant`: 기술력은 보유하고 있으나 제조기반이 부족한 국내 제약ㆍ바이오 기업"
+      ]
+    },
+    {
+      "score": {
+        "case_id": "PBLN_000000000128243",
+        "policy_name": "광양시 2026년 3차 소규모 사업장 사물인터넷 측정기기 설치 지원사업",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 1.0,
+        "required_keyword_recall": 0.75,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 5368,
+        "estimated_cost_usd": 0.0062
+      },
+      "category": "환경·제조",
+      "missed_numbers": [],
+      "missed_keywords": [
+        "중ㆍ소기업"
+      ],
+      "sample_extracted": [
+        "`who.any_of[0]`: 중소기업",
+        "`benefit.amount`: 사물인터넷(IoT) 측정기기 설치 지원",
+        "`apply.deadline`: 2026.12.02 ~ 2026.12.17",
+        "`apply.applicant`: 사업장"
+      ]
+    },
+    {
+      "score": {
+        "case_id": "PBLN_000000000128222",
+        "policy_name": "2026년 2차 ICT 중소기업 정보보호 지원 사업 전북지역 기업 모집",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 1.0,
+        "required_keyword_recall": 1.0,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 5190,
+        "estimated_cost_usd": 0.006
+      },
+      "category": "ICT·보안",
+      "missed_numbers": [],
+      "missed_keywords": [],
+      "sample_extracted": [
+        "`who.all[0]`: 중소기업기본법 제2조에 따른 중소기업으로서 공고일 현재 전북특별자치도 내 본사 또는 사업장을 보유한 기업",
+        "`who.all[1]`: 지역전략산업 영위기업 및 침해사고 피해기업 등",
+        "`benefit.amount`: SECaaS 패키지 이용 지원 및 월간 리포트 제공 지원",
+        "`apply.deadline`: 2026.11.30 ~ 2026.12.11"
+      ]
+    },
+    {
+      "score": {
+        "case_id": "PBLN_000000000128268",
+        "policy_name": "서귀포시 2026년 1인 여성 소상공인 출산급여 지원사업",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 1.0,
+        "required_keyword_recall": 1.0,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 4098,
+        "estimated_cost_usd": 0.0056
+      },
+      "category": "복지·출산",
+      "missed_numbers": [],
+      "missed_keywords": [],
+      "sample_extracted": [
+        "`who.all[0]`: 고용보험 미적용",
+        "`who.all[1]`: 제주도 내 사업장을 두고, 6개월 이상 사업 운영",
+        "`who.all[2]`: 출생 자녀 제주도 내 출생 등록",
+        "`who.all[3]`: 전년도 매출액 1,200만원 이상 또는 최근 3개월 매출 발생"
+      ]
+    },
+    {
+      "score": {
+        "case_id": "PBLN_000000000128264",
+        "policy_name": "2027년 1차 소상공인 민간아이돌봄서비스 이용 가구 모집",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 0.6667,
+        "required_keyword_recall": 1.0,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 6327,
+        "estimated_cost_usd": 0.0065
+      },
+      "category": "돌봄·소상공인",
+      "missed_numbers": [
+        4.0
+      ],
+      "missed_keywords": [],
+      "sample_extracted": [
+        "`who.all[0]`: 서울시 소상공인(사업주ㆍ상시근로자)",
+        "`who.all[1]`: 서울시 워라밸 포인트제 참여기업 상시근로자",
+        "`who.all[2]`: 야간근로자",
+        "`benefit.amount`: 아동 1명 최대 360만 원, 2명 540만 원 지원"
+      ]
+    },
+    {
+      "score": {
+        "case_id": "PBLN_000000000128258",
+        "policy_name": "경주시 2027년 청년어촌정착지원사업",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 1.0,
+        "required_keyword_recall": 1.0,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 4804,
+        "estimated_cost_usd": 0.006
+      },
+      "category": "수산·청년",
+      "missed_numbers": [],
+      "missed_keywords": [],
+      "sample_extracted": [
+        "`who.all[0]`: 만 18세 이상 ~ 만 40세 미만",
+        "`who.all[1]`: 경주시에 실제 거주",
+        "`who.all[2]`: 어업 및 양식업 경력 3년 이하",
+        "`who.all[3]`: 독립경영(독립경영 예정자 포함)"
+      ]
+    },
+    {
+      "score": {
+        "case_id": "PBLN_000000000128217",
+        "policy_name": "안산시 2027년 수산자원보호 직접직불제 사업",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 1.0,
+        "required_keyword_recall": 0.75,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 5954,
+        "estimated_cost_usd": 0.0066
+      },
+      "category": "수산·직불제",
+      "missed_numbers": [],
+      "missed_keywords": [
+        "방문"
+      ],
+      "sample_extracted": [
+        "`who.all[0]`: 어업인등과 면허 또는 허가를 받은 회사",
+        "`who.all[1]`: 어업경영 관련 정보 등을 등록한 어업인과 어업법인",
+        "`who.all[2]`: 기본의무와 2개 이상의 선택의무 이행세부계획서를 제출한 어업인 등"
+      ]
+    },
+    {
+      "score": {
+        "case_id": "PBLN_000000000128249",
+        "policy_name": "2026년 지역거점 AX 혁신 기술개발 사업",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 0.5,
+        "required_keyword_recall": 1.0,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 5163,
+        "estimated_cost_usd": 0.0057
+      },
+      "category": "AI·R&D",
+      "missed_numbers": [
+        9.0
+      ],
+      "missed_keywords": [],
+      "sample_extracted": [
+        "`who.all[0]`: 기업, 대학, 연구기관, 연구조합, 사업자단체 등 관련 규정에 해당되는 기관",
+        "`who.all[1]`: 주관연구개발기관으로 신청하는 기업의 경우는 접수 마감일 현재 기업부설연구소를 보유하고 있는 법인사업자여야 함",
+        "`benefit.points[0]`: 휴머노이드 제품 개발 연구개발비 지원",
+        "`apply.deadline`: 신청 기간"
+      ]
+    },
+    {
+      "score": {
+        "case_id": "PBLN_000000000128288",
+        "policy_name": "2027년 신성장 분야 혁신기업 육성 참여기업 모집",
+        "mode": "guarded",
+        "numeric_hallucination_rate": 0.0,
+        "zero_hallucination": true,
+        "required_number_recall": 0.0,
+        "required_keyword_recall": 1.0,
+        "quote_grounding_rate": 1.0,
+        "strict_quote_grounded": true,
+        "guardrail_passed": true,
+        "violation_rules": [],
+        "attempts": 1,
+        "recovered_by_retry": false,
+        "latency_ms": 8074,
+        "estimated_cost_usd": 0.0074
+      },
+      "category": "창업·혁신기업",
+      "missed_numbers": [
+        3.0,
+        5.0,
+        2027.0
+      ],
+      "missed_keywords": [],
+      "sample_extracted": [
+        "`who.all[0]`: 중소기업기본법 제2조 및 같은 법 시행령 제3조에 따른 중소기업",
+        "`who.all[1]`: 성장성 또는 성장잠재력 보유",
+        "`benefit.amount`: 전문 컨설팅과 사업화ㆍ금융ㆍ수출ㆍ인력ㆍR&Dㆍ투자 등 지원",
+        "`apply.deadline`: 2026.12.07 ~ 2026.12.30"
+      ]
+    }
+  ]
+}

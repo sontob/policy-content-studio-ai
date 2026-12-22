@@ -1,0 +1,123 @@
+[
+  {
+    "id": "01",
+    "notice_file": "01_8_고양시_장애인스포츠강좌이용권(11.27마감).hwp.txt",
+    "policy_name": "2027년 장애인스포츠강좌이용권 사업",
+    "issuer": "고양시",
+    "category": "복지·체육",
+    "required_numbers": [110000, 5, 69, 600],
+    "required_keywords": ["장애인", "11만원", "바우처", "중복"],
+    "has_exclusions": true,
+    "sample_quote": "지원금액 : 1인당 매월 11만원 (*현금 지급 아닌 바우처 형식 지원)"
+  },
+  {
+    "id": "02",
+    "notice_file": "02_9_고양시_대안교육기관_등_교복지원(12.11마감).hwp.txt",
+    "policy_name": "대안교육기관 및 경기도 외 소재 중·고등학교 입학생 교복비 지원",
+    "issuer": "경기도 · 고양시",
+    "category": "교육",
+    "required_numbers": [400000, 2026],
+    "required_keywords": ["고양시", "대안교육기관", "400,000원", "중복"],
+    "has_exclusions": true,
+    "sample_quote": "지원금액 : 최대 400,000원 이내 실제 구입비(학생 1인당)"
+  },
+  {
+    "id": "03",
+    "notice_file": "03_3_경기경제자유구역_인력채용_홍보_지원(11.30마감).hwpx.txt",
+    "policy_name": "경기경제자유구역 인력채용 홍보 지원사업",
+    "issuer": "(재)경기테크노파크",
+    "category": "기업지원",
+    "required_numbers": [500000, 4],
+    "required_keywords": ["경기경제자유구역", "중소", "500천원", "홍보물"],
+    "has_exclusions": true,
+    "sample_quote": "사업예산 : 기업당 500천원(VAT제외)"
+  },
+  {
+    "id": "04",
+    "notice_file": "04_「Age-Tech_종합지원센터_지원사업」_컨설팅_참여기업_모집_공고.txt",
+    "policy_name": "Age-Tech 종합지원센터 지원사업 컨설팅 참여기업 모집",
+    "issuer": "성남시니어산업혁신센터",
+    "category": "기업지원",
+    "required_numbers": [1, 4, 27],
+    "required_keywords": ["TRL", "사업자등록", "컨설팅", "지원 제외"],
+    "has_exclusions": true,
+    "sample_quote": "지원대상 : 기술성숙도(TRL) 1~4단계의 Age-Tech 제품·서비스 개발 기업(사업자등록 기업에 한함)"
+  },
+  {
+    "id": "05",
+    "notice_file": "05_-_2027년_스포츠강좌이용권_사업_안내_-.txt",
+    "policy_name": "2027년 스포츠강좌이용권 사업",
+    "issuer": "국민체육진흥공단",
+    "category": "복지·체육",
+    "required_numbers": [5, 18, 1800],
+    "required_keywords": ["저소득층", "유·청소년", "바우처", "장애인"],
+    "has_exclusions": true,
+    "sample_quote": "지원금액 : 1인당 매월 10만 5천원 (*현금 지급 아닌 바우처 형식 지원)"
+  },
+  {
+    "id": "06",
+    "notice_file": "06_(재)포항테크노파크_공고_제2026_-_262호.txt",
+    "policy_name": "2026년 철강산업 전환성장을 위한 사업재편 컨설팅 지원사업",
+    "issuer": "(재)포항테크노파크",
+    "category": "기업지원",
+    "required_numbers": [10000000, 5, 2026],
+    "required_keywords": ["철강", "중소·중견기업", "10,000천원", "부실징후기업"],
+    "has_exclusions": true,
+    "sample_quote": "기업당 최대 10,000천원 / 5개사 내외"
+  },
+  {
+    "id": "07",
+    "notice_file": "07_2027_미국_바이오_전시회_(BIO_USA_2027).txt",
+    "policy_name": "2027 미국 바이오 전시회 (BIO USA 2027) 한국관 참가기업 모집",
+    "issuer": "KOTRA · 한국바이오협회",
+    "category": "기업지원",
+    "required_numbers": [32, 5500000],
+    "required_keywords": ["KOTRA", "바이오", "550만원", "중복"],
+    "has_exclusions": true,
+    "sample_quote": "총 참가비가 아닌 참가 신청금 550만원을 한국바이오협회로 선납부 必"
+  },
+  {
+    "id": "08",
+    "notice_file": "08_2026년_하반기_김제시『청년_및_신혼부부.txt",
+    "policy_name": "2026년 하반기 김제시 청년 및 신혼부부 주택 전세자금 대출이자 지원사업",
+    "issuer": "김제시",
+    "category": "주거·청년",
+    "required_numbers": [2000000, 7, 180, 65],
+    "required_keywords": ["김제시", "전세자금", "중위소득", "무주택"],
+    "has_exclusions": true,
+    "sample_quote": "지 원 범 위 : 세대 당 연 최대 2백만원( ※ 자격요건 유지 시 최대 7년 지급)"
+  },
+  {
+    "id": "09",
+    "notice_file": "09_서울특별시_공고_제2026-1440호.txt",
+    "policy_name": "2026년 서울시 청년월세지원 사업",
+    "issuer": "서울특별시",
+    "category": "주거·청년",
+    "required_numbers": [200000, 12, 2400000, 15000, 150],
+    "required_keywords": ["서울시", "월세", "중위소득", "생애 1회"],
+    "has_exclusions": true,
+    "sample_quote": "지원금액 : 월 최대 20만원(최대 12개월/240만원) ※ 생애 1회"
+  },
+  {
+    "id": "10",
+    "notice_file": "10_kpass-notice.txt",
+    "policy_name": "2026년 K-패스 대중교통비 환급 지원사업",
+    "issuer": "국토교통부",
+    "category": "교통",
+    "required_numbers": [15, 20, 30, 53.3, 60],
+    "required_keywords": ["대중교통", "청년", "저소득층", "환급 제외"],
+    "has_exclusions": true,
+    "sample_quote": "일반 20%, 청년 30%, 저소득층 53.3% 환급"
+  },
+  {
+    "id": "11",
+    "notice_file": "11_youth-rent-notice.txt",
+    "policy_name": "청년 월세 특별지원 사업",
+    "issuer": "정부(복지로)",
+    "category": "주거·청년",
+    "required_numbers": [200000, 12, 2400000, 60],
+    "required_keywords": ["만 19세~34세", "무주택", "중위소득", "임차보증금"],
+    "has_exclusions": true,
+    "sample_quote": "월 최대 20만 원씩 12개월, 총 240만 원을 지원합니다."
+  }
+]
